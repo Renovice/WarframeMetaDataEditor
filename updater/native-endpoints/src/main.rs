@@ -358,6 +358,9 @@ fn replay_ledger(
     report["submissionInventory"]["gameplaySubmission"] =
         callback_dispatch::reviewed_gameplay_submission(pe, &report);
     report["submissionInventory"]["dnsOverHttpsTransfer"] = method_trace::reviewed_dns_transfer(pe, &report);
+    if let Some(irc) = method_trace::reviewed_irc_socket(pe, &report) {
+        report["submissionInventory"]["ircSocketFlow"] = irc;
+    }
     report["submissionInventory"]["statsServiceFlow"] = method_trace::reviewed_stats_service(pe, &report);
     report["submissionInventory"]["gameplayServiceFlow"] =
         method_trace::reviewed_gameplay_service_flow(pe, &report);

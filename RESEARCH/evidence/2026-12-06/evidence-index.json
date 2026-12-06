@@ -73,6 +73,12 @@
       "archivePath": "http-queue-closeout-2026-12-06/ledger-verification.json",
       "sha256": "2992b620bbaca88a9b2ccb486c804338888be1e52b36cad3379855d0d41ce546",
       "archiveSha256": "0afdbb0236feb6c87efabf8288081fed76e56ab1e47e142a3ca31c7d6ff99f49"
+    },
+    {
+      "file": "irc-socket-and-ida-cold-start.json",
+      "archivePath": "socket-producers-2026-12-06/irc-socket-and-ida-cold-start.json",
+      "sha256": "b455f645910931f730e879213de18ef6668a89ada1d4f83bb9683bbc8e8e741d",
+      "archiveSha256": "b455f645910931f730e879213de18ef6668a89ada1d4f83bb9683bbc8e8e741d"
     }
   ]
 }

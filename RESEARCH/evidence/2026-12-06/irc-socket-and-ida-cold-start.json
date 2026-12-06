@@ -1,0 +1,39 @@
+{
+  "executableSha256": "da606ad07156e6b921250b49d0fee7ebcf834571410647c805fc9aaed176c19c",
+  "archive": "work/native-analysis/exports/http-endpoints-2026-12/socket-producers-2026-12-06",
+  "workspaceIdaColdStart": {
+    "listenerPresentBefore": false,
+    "processUsesWorkspaceDatabase": true,
+    "provider": "ida",
+    "executableSha256": "da606ad07156e6b921250b49d0fee7ebcf834571410647c805fc9aaed176c19c",
+    "query": "0x141212cc0",
+    "xrefCount": 4
+  },
+  "reviewedIrcSocketFlow": {
+    "classification": "irc-chat",
+    "initializerRva": 18951360,
+    "outboundQueueOffset": 160,
+    "queueNodeStringOffset": 24,
+    "scope": "observed IRC worker setup and outgoing queue; runtime server selection and other socket users remain open",
+    "secureSendDispatchRva": 1703713,
+    "socketOffset": 120,
+    "threadStartCallRva": 18951881,
+    "winsockSendRva": 1703728,
+    "workerName": "Irc",
+    "workerNameReferenceRva": 18951584,
+    "workerRegistrationRva": 18951863,
+    "workerRva": 1695104
+  },
+  "ledgerVerification": {
+    "checkedConstructorSites": 355,
+    "checkedEdgeSites": 8,
+    "checkedLuaFiles": [
+      "B.Font.toc",
+      "B.Font.cache"
+    ],
+    "checkedTransportSites": 3,
+    "coverageCertification": "incomplete",
+    "scope": "executable and observation hashes; recorded native instruction sites",
+    "status": "recorded-sites-verified"
+  }
+}

@@ -1429,6 +1429,38 @@ pub(super) fn reviewed_dns_transfer(pe: &Pe, native: &Value) -> Value {
         "scope":"reviewed direct resolver calls"})
 }
 
+pub(super) fn reviewed_irc_socket(pe: &Pe, native: &Value) -> Option<Value> {
+    let send_site = 0x19ff30;
+    let send = &native["submissionInventory"]["ordinaryImportFrontier"]["ws2_32.dll!#19"];
+    if native["executableSha256"] != REVIEWED_EXE
+        || !send["directSites"].as_array()?.iter().any(|row| row["siteRva"] == send_site)
+        || pe.c_string(0x20e5fc0) != Some("Irc")
+        || pe.c_string(0x20e5fc8) != Some("/Lotus/Language/Menu/Chat_ConnectingError")
+        || !pe.at(0x1212da0).is_some_and(|ins| {
+            ins.is_ip_rel_memory_operand() && ins.ip_rel_memory_address() == 0x20e5fc0
+        })
+        || !calls_target(pe, 0x1212dc7, 0xd2ea20)
+        || !calls_target(pe, 0x1212ec9, 0xd0c910)
+        || pe.bytes(0x1212eb0, 11)
+            != Some(b"\x48\x8d\x05\xc9\xae\xf8\xfe\x48\x89\x42\x08")
+        || pe.bytes(0x19fb08, 7) != Some(b"\x49\x8d\x9f\xa0\x00\x00\x00")
+        || pe.bytes(0x19fe70, 7) != Some(b"\x49\x8b\x97\xa8\x00\x00\x00")
+        || pe.bytes(0x19fee0, 4) != Some(b"\x48\x8d\x58\x18")
+        || pe.bytes(0x19ff26, 10) != Some(b"\x49\x8b\x4f\x78\x45\x33\xc9\x44\x8b\xc7")
+    {
+        return None;
+    }
+
+    Some(json!({
+        "classification":"irc-chat","workerRva":0x19dd80,"initializerRva":0x1212cc0,
+        "workerName":"Irc","workerNameReferenceRva":0x1212da0,
+        "workerRegistrationRva":0x1212eb7,"threadStartCallRva":0x1212ec9,
+        "outboundQueueOffset":0xa0,"queueNodeStringOffset":0x18,
+        "socketOffset":0x78,"winsockSendRva":send_site,"secureSendDispatchRva":0x19ff21,
+        "scope":"observed IRC worker setup and outgoing queue; runtime server selection and other socket users remain open"
+    }))
+}
+
 pub(super) fn reviewed_gameplay_service_flow(pe: &Pe, native: &Value) -> Value {
     if native["executableSha256"] != REVIEWED_EXE {
         return json!({"status":"unreviewed-build"});
