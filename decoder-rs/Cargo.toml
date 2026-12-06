@@ -1,0 +1,9 @@
+[package]
+name = "renovice-pkg-decode"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+zstd-safe = { version = "7", features = ["experimental"] }
