@@ -1,0 +1,48 @@
+{
+  "scope": "Historical local server log lines. URL query and session identifiers are omitted. Build, caller, and response remain unverified.",
+  "filesScanned": 16,
+  "rows": [
+    {
+      "method": "GET",
+      "path": "/api/worldState.php",
+      "unknownEndpointWarning": false,
+      "logLines": 1,
+      "files": [
+        "debug.log.2026-11-19"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/cdn/worldState.php",
+      "unknownEndpointWarning": false,
+      "logLines": 285,
+      "files": [
+        "debug.log.2026-10-31",
+        "debug.log.2026-11-01",
+        "debug.log.2026-11-02",
+        "debug.log.2026-11-04",
+        "debug.log.2026-11-05",
+        "debug.log.2026-11-06",
+        "debug.log.2026-11-07",
+        "debug.log.2026-11-10",
+        "debug.log.2026-11-19",
+        "debug.log.2026-11-20",
+        "debug.log.2026-11-27",
+        "debug.log.2026-11-29",
+        "debug.log.2026-12-04",
+        "debug.log.2026-12-06"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/dynamic/worldState.php",
+      "unknownEndpointWarning": false,
+      "logLines": 4,
+      "files": [
+        "debug.log.2026-11-05",
+        "debug.log.2026-11-19",
+        "debug.log.2026-11-20"
+      ]
+    }
+  ]
+}

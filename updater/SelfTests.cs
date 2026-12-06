@@ -359,7 +359,51 @@ public static class SelfTests
             Equal(0, issues.Count(x => x.Severity == ValidationSeverity.Error));
         }, ref passed);
 
-        Console.WriteLine($"[self-test] PASS {passed}/12");
+        Test("endpoint preview distinguishes missing evidence from unchanged and new commands", () =>
+        {
+            var temp = Directory.CreateTempSubdirectory("openwf-endpoint-diff-");
+            try
+            {
+                string root = temp.FullName, routes = Path.Combine(root, "src", "routes");
+                Directory.CreateDirectory(routes);
+                File.WriteAllText(Path.Combine(routes, "api.ts"), "");
+                File.WriteAllText(Path.Combine(root, "src", "app.ts"), "app.use(\"/stats\", statsRouter);");
+                File.WriteAllText(Path.Combine(routes, "stats.ts"), """
+                    statsRouter.get("/leaderboardWeekly.php", handler);
+                    statsRouter.post("/leaderboardWeekly.php", handler);
+                    """);
+                string prior = Path.Combine(root, "prior");
+                Directory.CreateDirectory(prior);
+                string reference = Path.Combine(prior, "prelaunch-review.json");
+                var names = EndpointCoverage.NativeCommands("OldCommand *"u8.ToArray());
+                void Write(string output, string? baseline)
+                    => EndpointCoverage.Write(root, output, "test", new(StringComparer.Ordinal), names, baseline);
+                System.Text.Json.Nodes.JsonNode Read()
+                    => System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(Path.Combine(root, "endpoint-coverage.json")))!;
+                Write(root, reference);
+                Equal("reference-has-no-coverage", Read()["nativeComparison"]!.GetValue<string>());
+                string logs = Directory.CreateDirectory(Path.Combine(root, "logs")).FullName;
+                string log = Path.Combine(logs, "debug.log");
+                File.WriteAllText(log, "[http] POST /api/old.php?private=value 200");
+                Write(prior, null);
+                File.WriteAllText(log, "[http] GET /api/new.php?private=value 200\n[http] POST /stats/leaderboardWeekly.php?private=value 200");
+                Write(root, reference);
+                Equal(3, Read()["observedHistory"]!.AsArray().Count);
+                Equal("GET /api/new.php", Read()["newlyObserved"]![0]!.GetValue<string>());
+                var stats = Read()["routes"]!.AsArray().Where(row => row!["source"]!.GetValue<string>() == "stats.ts").ToArray();
+                Equal("GET /stats/leaderboardWeekly.php", stats[0]!["methodPath"]!.GetValue<string>());
+                Equal("POST /stats/leaderboardWeekly.php", stats[1]!["methodPath"]!.GetValue<string>());
+                Equal(1, stats[1]!["historicalLogLines"]!.GetValue<int>());
+                Equal("compared", Read()["nativeComparison"]!.GetValue<string>());
+                Equal(0, Read()["nativeChanges"]!["addedNativeCommands"]!.AsArray().Count);
+                names = EndpointCoverage.NativeCommands("NewCommand *"u8.ToArray());
+                Write(root, reference);
+                Equal("NewCommand", Read()["nativeChanges"]!["addedNativeCommands"]![0]!.GetValue<string>());
+                Equal("OldCommand", Read()["nativeChanges"]!["removedNativeCommands"]![0]!.GetValue<string>());
+            }
+            finally { temp.Delete(true); }
+        }, ref passed);
+        Console.WriteLine($"[self-test] PASS {passed}/13");
     }
 
     static ChallengeMetadataSnapshot Snapshot(string id, params (string Key, string Reward)[] values)

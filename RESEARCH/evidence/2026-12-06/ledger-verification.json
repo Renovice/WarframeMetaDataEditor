@@ -1,0 +1,12 @@
+{
+  "checkedConstructorSites": 355,
+  "checkedEdgeSites": 8,
+  "checkedLuaFiles": [
+    "B.Font.toc",
+    "B.Font.cache"
+  ],
+  "checkedTransportSites": 3,
+  "coverageCertification": "incomplete",
+  "scope": "executable and observation hashes; recorded native instruction sites",
+  "status": "recorded-sites-verified"
+}

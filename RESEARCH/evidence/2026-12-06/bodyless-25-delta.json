@@ -1,0 +1,728 @@
+{
+  "baseline": "bodyless-transport-2026-12-06/bodyless-worklist.json",
+  "report": "native-endpoint-map.json",
+  "nativeMethod": "GET",
+  "priorUnbound": 25,
+  "movedToConditionalPath": 23,
+  "tracedToCallerUrl": 2,
+  "census": {
+    "directTransfers": 87,
+    "boundRelative": 1,
+    "conditionalPath": 71,
+    "reviewedPathLead": 8,
+    "runtimeUrl": 7,
+    "unboundDecoderLead": 0,
+    "noPathLead": 0
+  },
+  "sites": [
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 1041032,
+          "path": "getSkuCatalog.php"
+        }
+      ],
+      "producerRva": 1040880,
+      "queuePathCandidate": {
+        "blockers": [
+          "copy-window-callback-write-alias"
+        ],
+        "copySourceLoadRva": 1041214,
+        "decoderCallRva": 1041032,
+        "delimiterAtDecoder": true,
+        "relativePath": "getSkuCatalog.php",
+        "scope": "decoded relative path at queue argument",
+        "stringCopyCallRva": 1041253
+      },
+      "siteRva": 1041269,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 2609784,
+          "path": "primeAccessUpgrade.php"
+        }
+      ],
+      "producerRva": 2609632,
+      "queuePathCandidate": {
+        "blockers": [
+          "copy-window-callback-write-alias"
+        ],
+        "copySourceLoadRva": 2609966,
+        "decoderCallRva": 2609784,
+        "delimiterAtDecoder": true,
+        "relativePath": "primeAccessUpgrade.php",
+        "scope": "decoded relative path at queue argument",
+        "stringCopyCallRva": 2610005
+      },
+      "siteRva": 2610021,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 2728512,
+          "path": "confirmGuildInvitation.php"
+        }
+      ],
+      "producerRva": 2728256,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias",
+          "receiver-field-write-alias"
+        ],
+        "callbackWrites": {
+          "2728684": [
+            2728675
+          ]
+        },
+        "decoderCallRva": 2728512,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [
+          2728638,
+          2728657
+        ],
+        "relativePath": "confirmGuildInvitation.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 2728699,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 3222656,
+          "path": "steamIsSiteLicense.php"
+        }
+      ],
+      "producerRva": 3221280,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias"
+        ],
+        "callbackWrites": {
+          "3222911": [
+            3222898
+          ]
+        },
+        "decoderCallRva": 3222656,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [],
+        "relativePath": "steamIsSiteLicense.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 3222926,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 3683901,
+          "path": "getVendorInfo.php"
+        }
+      ],
+      "producerRva": 3683456,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias"
+        ],
+        "callbackWrites": {
+          "3684128": [
+            3684114
+          ]
+        },
+        "decoderCallRva": 3683901,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [],
+        "relativePath": "getVendorInfo.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 3684143,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "bindingLossSites": null,
+          "decoderCallRva": 4399874,
+          "path": "getGuildDojo.php",
+          "sameStackArgument": false
+        }
+      ],
+      "producerRva": 4399728,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias",
+          "caller-url-selected-on-alternate-branch",
+          "virtual-url-writer-runtime-target"
+        ],
+        "decoderCallRva": 4399874,
+        "delimiterAtDecoder": true,
+        "relativePath": "getGuildDojo.php",
+        "scope": "decoded relative path at queue argument"
+      },
+      "siteRva": 4399966,
+      "transfer": "call",
+      "urlSource": {
+        "kind": "caller-url-or-generated-dojo-url",
+        "selectorCallRva": 4399885,
+        "urlArgumentIndex": 2,
+        "virtualUrlWriterCallRva": 4399912
+      }
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 5427098,
+          "path": "authorizeNewHwid.php"
+        }
+      ],
+      "producerRva": 5426752,
+      "queuePathCandidate": {
+        "blockers": [
+          "copy-window-callback-write-alias"
+        ],
+        "copySourceLoadRva": 5427386,
+        "decoderCallRva": 5427098,
+        "delimiterAtDecoder": true,
+        "relativePath": "authorizeNewHwid.php",
+        "scope": "decoded relative path at queue argument",
+        "stringCopyCallRva": 5427426
+      },
+      "siteRva": 5427443,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "bindingLossSites": [
+            {
+              "directCalleeRva": null,
+              "reason": "instruction-invalidates-binding",
+              "rva": 9444550
+            }
+          ],
+          "decoderCallRva": 9444434,
+          "path": "getNewRewardSeed.php",
+          "sameStackArgument": true
+        }
+      ],
+      "producerRva": 9444064,
+      "queuePathAlternatives": {
+        "alternateJoinRva": 9444911,
+        "alternateResetCallRva": 9444734,
+        "paths": [
+          {
+            "blockers": [
+              "reference-count-write-alias"
+            ],
+            "decoderCallRva": 9444434,
+            "delimiterAtDecoder": true,
+            "relativePath": "getNewRewardSeed.php",
+            "scope": "decoded relative path at queue argument"
+          },
+          {
+            "blockers": [
+              "reference-count-write-alias"
+            ],
+            "decoderCallRva": 9444829,
+            "delimiterAtDecoder": true,
+            "relativePath": "deleteSession.php",
+            "scope": "decoded relative path at queue argument"
+          }
+        ],
+        "scope": "reviewed branches reuse the same queue URL slot",
+        "selectorRva": 9444592
+      },
+      "siteRva": 9444641,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 9479720,
+          "path": "steamVerifyOwned.php"
+        }
+      ],
+      "producerRva": 9479568,
+      "queuePathCandidate": {
+        "blockers": [
+          "copy-window-callback-write-alias"
+        ],
+        "copySourceLoadRva": 9479902,
+        "decoderCallRva": 9479720,
+        "delimiterAtDecoder": true,
+        "relativePath": "steamVerifyOwned.php",
+        "scope": "decoded relative path at queue argument",
+        "stringCopyCallRva": 9479941
+      },
+      "siteRva": 9479957,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 9492832,
+          "path": "reduceGuildTier.php"
+        }
+      ],
+      "producerRva": 9492448,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias"
+        ],
+        "callbackWrites": {
+          "9493124": [
+            9493112
+          ]
+        },
+        "decoderCallRva": 9492832,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [],
+        "relativePath": "reduceGuildTier.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 9493138,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [],
+      "excludedDecoderLeads": [
+        {
+          "bindingLossSites": null,
+          "decoderCallRva": 10049623,
+          "path": "getGuildDojo.php",
+          "sameStackArgument": false
+        }
+      ],
+      "producerRva": 10049456,
+      "siteRva": 10049690,
+      "transfer": "call",
+      "urlSource": {
+        "kind": "caller-supplied-dojo-url",
+        "selectorCallRva": 10049634,
+        "status": "url-values-unresolved",
+        "urlArgumentIndex": 3
+      }
+    },
+    {
+      "decoderLeads": [
+        {
+          "bindingLossSites": null,
+          "decoderCallRva": 11395339,
+          "path": "verifyForceJoinSession.php",
+          "sameStackArgument": false
+        }
+      ],
+      "producerRva": 11390960,
+      "queuePathCandidate": {
+        "baseDecoderCallRva": 11395262,
+        "blockers": [
+          "reference-count-write-alias"
+        ],
+        "callbackWrites": {
+          "11395601": [
+            11395589
+          ]
+        },
+        "decoderCallRva": 11395339,
+        "delimiterAtDecoder": true,
+        "relativePath": "verifyForceJoinSession.php",
+        "scope": "decoded relative path at queue argument"
+      },
+      "siteRva": 11395615,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 12298134,
+          "path": "trading.php"
+        }
+      ],
+      "producerRva": 12297936,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias",
+          "virtual-url-writer-runtime-target"
+        ],
+        "callbackWrites": {
+          "12298336": [
+            12298324
+          ]
+        },
+        "decoderCallRva": 12298134,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [],
+        "relativePath": "trading.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": [
+          12298159
+        ]
+      },
+      "siteRva": 12298350,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [],
+      "excludedDecoderLeads": [
+        {
+          "bindingLossSites": [
+            {
+              "directCalleeRva": 24105424,
+              "reason": "instruction-invalidates-binding",
+              "rva": 16431396
+            }
+          ],
+          "decoderCallRva": 16431357,
+          "path": "getGuildDojo.php",
+          "sameStackArgument": true
+        }
+      ],
+      "producerRva": 16431168,
+      "siteRva": 16431671,
+      "transfer": "call",
+      "urlSource": {
+        "callerUrlAppendCallRva": 16431445,
+        "kind": "caller-supplied-dojo-url-with-appended-query",
+        "priorUrlResetCallRva": 16431396,
+        "selectorCallRva": 16431368,
+        "status": "url-values-unresolved",
+        "urlArgumentIndex": 4
+      }
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 19599902,
+          "path": "steamPacks.php"
+        }
+      ],
+      "producerRva": 19599728,
+      "queuePathCandidate": {
+        "blockers": [
+          "copy-window-callback-write-alias"
+        ],
+        "copySourceLoadRva": 19600058,
+        "decoderCallRva": 19599902,
+        "delimiterAtDecoder": true,
+        "relativePath": "steamPacks.php",
+        "scope": "decoded relative path at queue argument",
+        "stringCopyCallRva": 19600097
+      },
+      "siteRva": 19600113,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 19964892,
+          "path": "leaveSession.php"
+        }
+      ],
+      "producerRva": 19964640,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias"
+        ],
+        "callbackWrites": {
+          "19965539": [
+            19965524
+          ]
+        },
+        "decoderCallRva": 19964892,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [],
+        "relativePath": "leaveSession.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 19965553,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 21644726,
+          "path": "renewToken.php"
+        }
+      ],
+      "producerRva": 21644480,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias"
+        ],
+        "callbackWrites": {
+          "21644783": [
+            21644769
+          ]
+        },
+        "decoderCallRva": 21644726,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [],
+        "relativePath": "renewToken.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 21644798,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 21723981,
+          "path": "getPastWeeklyChallenges.php"
+        }
+      ],
+      "producerRva": 21720096,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias"
+        ],
+        "callbackWrites": {
+          "21724126": [
+            21724114
+          ]
+        },
+        "decoderCallRva": 21723981,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [],
+        "relativePath": "getPastWeeklyChallenges.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 21724140,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 21724495,
+          "path": "getGuildEventScore.php"
+        },
+        {
+          "decoderCallRva": 21723981,
+          "path": "getPastWeeklyChallenges.php"
+        }
+      ],
+      "producerRva": 21720096,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias"
+        ],
+        "callbackWrites": {
+          "21724681": [
+            21724669
+          ]
+        },
+        "decoderCallRva": 21724495,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [],
+        "relativePath": "getGuildEventScore.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 21724695,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 21767625,
+          "path": "setAllianceGuildPermissions.php"
+        }
+      ],
+      "producerRva": 21767344,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias"
+        ],
+        "callbackWrites": {
+          "21767842": [
+            21767828
+          ]
+        },
+        "decoderCallRva": 21767625,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [],
+        "relativePath": "setAllianceGuildPermissions.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 21767857,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 24606846,
+          "path": "inventory.php"
+        }
+      ],
+      "producerRva": 24606240,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias"
+        ],
+        "callbackWrites": {
+          "24607044": [
+            24607032
+          ]
+        },
+        "decoderCallRva": 24606846,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [],
+        "relativePath": "inventory.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 24607058,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 24804970,
+          "path": "modularWeaponSale.php"
+        }
+      ],
+      "producerRva": 24803952,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias",
+          "receiver-field-write-alias"
+        ],
+        "callbackWrites": {
+          "24805188": [
+            24805168
+          ]
+        },
+        "decoderCallRva": 24804970,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [
+          24805150
+        ],
+        "relativePath": "modularWeaponSale.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 24805203,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 25203561,
+          "path": "modularWeaponSale.php"
+        }
+      ],
+      "producerRva": 25202592,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias",
+          "receiver-field-write-alias"
+        ],
+        "callbackWrites": {
+          "25203705": [
+            25203687
+          ]
+        },
+        "decoderCallRva": 25203561,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [
+          25203664
+        ],
+        "relativePath": "modularWeaponSale.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 25203719,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 25561901,
+          "path": "completeCalendarEvent.php"
+        }
+      ],
+      "producerRva": 25561552,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias"
+        ],
+        "callbackWrites": {
+          "25562361": [
+            25562347
+          ]
+        },
+        "decoderCallRva": 25561901,
+        "delimiterAtDecoder": true,
+        "receiverWrites": [],
+        "relativePath": "completeCalendarEvent.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 25562376,
+      "transfer": "call"
+    },
+    {
+      "decoderLeads": [
+        {
+          "decoderCallRva": 25914127,
+          "path": "removeFriend.php"
+        },
+        {
+          "decoderCallRva": 25914631,
+          "path": "addFriend.php",
+          "source": "control-flow-decoder-recovery"
+        },
+        {
+          "decoderCallRva": 25915436,
+          "path": "removeFriend.php",
+          "source": "control-flow-decoder-recovery"
+        }
+      ],
+      "producerRva": 25913168,
+      "queuePathCandidate": {
+        "blockers": [
+          "reference-count-write-alias",
+          "path-boundary-unproven"
+        ],
+        "callbackWrites": {
+          "25915576": [
+            25915564
+          ]
+        },
+        "decoderCallRva": 25915436,
+        "delimiterAtDecoder": false,
+        "receiverWrites": [],
+        "relativePath": "removeFriend.php",
+        "scope": "decoded relative path at queue argument",
+        "temporaryBufferWrites": [],
+        "virtualUrlCalls": []
+      },
+      "siteRva": 25915590,
+      "transfer": "call"
+    }
+  ]
+}

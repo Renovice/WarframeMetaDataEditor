@@ -134,3 +134,5 @@ The update trigger is a changed installed `Packages.bin` or relevant cache/dataf
 manual command can run `scan` after the official launcher finishes. A normal game login is not used as
 the data transport. The report may recommend server code or schema work, but only modules whose exact
 adapter and validators already exist can be applied automatically.
+
+Endpoint coverage certification is specified in [Endpoint coverage certification](ENDPOINT_COVERAGE_ARCHITECTURE.md).

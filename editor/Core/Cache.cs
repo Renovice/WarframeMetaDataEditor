@@ -29,7 +29,9 @@ public static class Cache
     {
         if (!File.Exists(toc) || !File.Exists(cache))
             throw new FileNotFoundException($"{Path.GetFileName(toc)}/.cache not found");
-        var (off, comp, dec) = FindEntry(toc, fullPath);
+        var entries = FindEntries(toc, path => path == fullPath);
+        if (!entries.TryGetValue(fullPath, out var entry)) throw new FileNotFoundException($"{fullPath} not found in {toc}");
+        var (off, comp, dec) = entry;
         byte[] blob = new byte[comp];
         using (var fs = File.OpenRead(cache)) { fs.Seek(off, SeekOrigin.Begin); fs.ReadExactly(blob); }
         return DecompressEntry(blob, comp, dec);
@@ -112,7 +114,7 @@ public static class Cache
 
     // Resolve full paths via the directory-only tree (parentDirIndex indexes m_dirs; root=0),
     // then match the requested full path. Mirrors cache_extract.py parse_toc.
-    static (long off, int comp, int dec) FindEntry(string tocPath, string wantFullPath)
+    static Dictionary<string, (long off, int comp, int dec)> FindEntries(string tocPath, Predicate<string> select)
     {
         byte[] t = File.ReadAllBytes(tocPath);
         if (BitConverter.ToUInt32(t, 0) != TOC_MAGIC) throw new InvalidDataException("bad .toc magic");
@@ -151,13 +153,29 @@ public static class Cache
         for (int k = 0; k < dirName.Count; k++) BuildDir(k);
 
         // Duplicate entries can resolve to the same path (ts==0 dupes); last valid wins (mirrors cache_extract.py dict).
-        (long off, int comp, int dec)? found = null;
+        var selected = new Dictionary<string, (long, int, int)>(StringComparer.Ordinal);
         foreach (var f in files)
-            if (f.par >= 0 && f.par < dpath.Length && dpath[f.par] + "/" + f.name == wantFullPath)
-                found = (f.off, f.comp, f.dec);
-        if (found is { } v) return v;
+        {
+            if (f.par < 0 || f.par >= dpath.Length) continue;
+            var path = dpath[f.par] + "/" + f.name;
+            if (select(path)) selected[path] = (f.off, f.comp, f.dec);
+        }
+        return selected;
+    }
 
-        throw new FileNotFoundException($"{wantFullPath} not found in {tocPath}");
+    public static IEnumerable<(string Path, byte[] Body)> ReadLuaBodies(string cacheDir)
+    {
+        var entries = FindEntries(Path.Combine(cacheDir, "B.Font.toc"), p => p.EndsWith(".lua", StringComparison.Ordinal));
+        using var stream = File.OpenRead(Path.Combine(cacheDir, "B.Font.cache"));
+        foreach (var (path, entry) in entries.OrderBy(x => x.Value.off))
+        {
+            stream.Position = entry.off;
+            byte[] packed = new byte[entry.comp];
+            stream.ReadExactly(packed);
+            var body = DecompressEntry(packed, entry.comp, entry.dec);
+            if (body.Length != entry.dec) throw new InvalidDataException($"Unexpected Lua body length for {path}");
+            yield return (path, body);
+        }
     }
 
     static byte[] DecompressEntry(byte[] blob, int comp, int dec)
@@ -178,10 +196,10 @@ public static class Cache
                 throw new InvalidDataException("bad Oodle block header");
             uint num1 = BE32(packed, offset), num2 = BE32(packed, offset + 4); offset += 8;
             int csize = (int)((num1 >> 2) & 0xFFFFFF), bdec = (int)((num2 >> 5) & 0xFFFFFF);
-            if (packed.Length < offset + csize || packed[offset] != 0x8C)
+            if (packed.Length < offset + csize || (csize != bdec && packed[offset] != 0x8C))
                 throw new InvalidDataException("bad Oodle block payload");
             var block = packed[offset..(offset + csize)]; offset += csize;
-            var d = Oodle.Decompress(block, bdec);
+            var d = csize == bdec ? block : Oodle.Decompress(block, bdec);
             Buffer.BlockCopy(d, 0, outp, outPos, bdec); outPos += bdec;
         }
         return outp;

@@ -1,0 +1,78 @@
+{
+  "workspaceArchive": "work/native-analysis/exports/http-endpoints-2026-12",
+  "executableSha256": "da606ad07156e6b921250b49d0fee7ebcf834571410647c805fc9aaed176c19c",
+  "idaProject": {
+    "path": "work/native-analysis/ida-projects/da606ad07156e6b921250b49d0fee7ebcf834571410647c805fc9aaed176c19c/Warframe.x64.exe.i64",
+    "sha256": "3d1f3d000737be4e936a1e060d30bf8edffcbe8e75d8a98a4b5c12ad51c93518",
+    "size": 649117802
+  },
+  "reaCommit": "1af24d7621584061b0a2c403cf90fb1842bc9f42",
+  "reports": [
+    {
+      "file": "new-path-candidates.json",
+      "archivePath": "unbound-bridge-23-2026-12-06/new-path-candidates.json",
+      "sha256": "773712caf841f61c749bdc6049f94063cca01d4065900422ab26466c7334e1fa",
+      "archiveSha256": "e0e5025f7c677f1ee1d280e23409504d925d0cea0e01fbb4290744558acda6e9"
+    },
+    {
+      "file": "bodyless-25-delta.json",
+      "archivePath": "bodyless-25-2026-12-06/bodyless-25-delta.json",
+      "sha256": "8093f86f030467b1b7b404ac92dcfe6f271798d361ac032d5616b1eeb35c35aa",
+      "archiveSha256": "ef88780e4cfe68831f17ea376b71c7ca098f2b93ca9a576c40357ee2dcdc75d3"
+    },
+    {
+      "file": "writer-route-comparison.json",
+      "archivePath": "lotus-web-command-2026-12-06/writer-route-comparison.json",
+      "sha256": "00474b49c68336c4655ffdce66d200945af2cd0dc2ef0914106b1764ba2e897a",
+      "archiveSha256": "ed02c1d848d75f4e3e1a203864df210fc1f82d03a87a92384494664feac892f2"
+    },
+    {
+      "file": "body-method-and-receiver-evidence.json",
+      "archivePath": "lotus-web-command-body-2026-12-06/body-method-and-receiver-evidence.json",
+      "sha256": "de3df193ea3e69f0f4bade2f1a642bf7aa2a7c8c3621d93430d6549b8410c913",
+      "archiveSha256": "c2acebf387a5f3ad5c708c1211f85d993b01e42e10b4f13c2e9c30c44d7166c4"
+    },
+    {
+      "file": "lua-bodies-source.json",
+      "archivePath": "lotus-command-callers-2026-12-06/lua-bodies-source.json",
+      "sha256": "7795850d3538ac54c06e27302d81ad61e159bf2589489e2165b7a7eeed748107",
+      "archiveSha256": "aa1777d66061a4a8faebf5b593dfa2f4cd0269e324013fc96f111d4edec0fead"
+    },
+    {
+      "file": "typed-lua-caller-leads.json",
+      "archivePath": "lotus-command-callers-2026-12-06/typed-lua-caller-leads.json",
+      "sha256": "f59cabbab0967646858e2bf5788a7900059d69ff5962e9812f05ddd42f007dc1",
+      "archiveSha256": "f59cabbab0967646858e2bf5788a7900059d69ff5962e9812f05ddd42f007dc1"
+    },
+    {
+      "file": "decompiled-receiver-traces.json",
+      "archivePath": "lotus-command-callers-2026-12-06/decompiled-receiver-traces.json",
+      "sha256": "14d26db4d3c0e330435514e0116b68811cd167acd2c802931e0291dd95c89f13",
+      "archiveSha256": "b23dad40d01ae1569abfe5f63bcba44e122fc9be1bdc9ee7c53b34bed83d765c"
+    },
+    {
+      "file": "private-server-method-observations.json",
+      "archivePath": "lotus-command-callers-2026-12-06/private-server-method-observations.json",
+      "sha256": "96dd4116d512a1fae7f2d06cc0b3f2c7547666f559cc4e7ba03ba11eb2bdbb18",
+      "archiveSha256": "be113f5ebca65d00a259bb365b8e31516c632c41934725656ae89f3bafd9f670"
+    },
+    {
+      "file": "transport-and-queue-evidence.json",
+      "archivePath": "http-queue-closeout-2026-12-06/transport-and-queue-evidence.json",
+      "sha256": "2beb54a1a83e9002ae077813050047fe1bc2e0a6a89ea3253e0f3c0ea3378a0d",
+      "archiveSha256": "3ba17ed2569d06e5fadd3b0677522ec10104b9bd382c2f89f66a45c40705b0cd"
+    },
+    {
+      "file": "private-server-route-observations.json",
+      "archivePath": "http-queue-closeout-2026-12-06/private-server-route-observations.json",
+      "sha256": "39dafcc246367e58aaafe2fb1b8b8c7850165836b22f78d6a028048f5b11a0b3",
+      "archiveSha256": "df24d0211e5228569692c5a61740549882a3d8280bdb765e4a34b3cd4782d21a"
+    },
+    {
+      "file": "ledger-verification.json",
+      "archivePath": "http-queue-closeout-2026-12-06/ledger-verification.json",
+      "sha256": "2992b620bbaca88a9b2ccb486c804338888be1e52b36cad3379855d0d41ce546",
+      "archiveSha256": "0afdbb0236feb6c87efabf8288081fed76e56ab1e47e142a3ca31c7d6ff99f49"
+    }
+  ]
+}

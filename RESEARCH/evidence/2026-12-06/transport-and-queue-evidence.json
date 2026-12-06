@@ -1,0 +1,334 @@
+{
+  "executableSha256": "da606ad07156e6b921250b49d0fee7ebcf834571410647c805fc9aaed176c19c",
+  "scope": "Direct call sites in the pinned EXE only. Dynamic pointers and upper-layer reachability remain open.",
+  "winHttp": {
+    "openRequest": [
+      {
+        "functionRva": 4849216,
+        "literalVerbArgument": "GET",
+        "siteRva": 4849417,
+        "transfer": "call"
+      }
+    ],
+    "sendRequest": [
+      {
+        "functionRva": 18571872,
+        "literalVerbArgument": null,
+        "siteRva": 18571989,
+        "transfer": "call"
+      }
+    ],
+    "flow": {
+      "callEdges": [
+        {
+          "siteRva": 18494885,
+          "targetRva": 26152224
+        },
+        {
+          "siteRva": 21274656,
+          "targetRva": 4474544
+        },
+        {
+          "siteRva": 20046363,
+          "targetRva": 6354544
+        },
+        {
+          "siteRva": 20046649,
+          "targetRva": 21445056
+        },
+        {
+          "siteRva": 21445101,
+          "targetRva": 2107968
+        },
+        {
+          "siteRva": 20046699,
+          "targetRva": 18201504
+        },
+        {
+          "siteRva": 18201565,
+          "targetRva": 18727808
+        },
+        {
+          "siteRva": 18201592,
+          "targetRva": 4143296
+        }
+      ],
+      "classification": "asset-cache",
+      "fieldInstructionRvas": [
+        24447453,
+        24447670,
+        24447801,
+        20046248,
+        20046576,
+        20046622,
+        20046657,
+        18495144
+      ],
+      "imports": [
+        {
+          "iatRva": 33512840,
+          "name": "WinHttpCrackUrl",
+          "siteRva": 24447376
+        },
+        {
+          "iatRva": 33512896,
+          "name": "WinHttpConnect",
+          "siteRva": 2108262
+        },
+        {
+          "iatRva": 33512880,
+          "name": "WinHttpOpenRequest",
+          "siteRva": 4849417
+        },
+        {
+          "iatRva": 33512872,
+          "name": "WinHttpSendRequest",
+          "siteRva": 18571989
+        }
+      ],
+      "method": "GET",
+      "path": {
+        "assetPathBuilderRva": 6354544,
+        "assetValuesState": "not-enumerated",
+        "optionalOriginFormat": "/origin/%08X",
+        "recordFlagOffset": 1049
+      },
+      "scope": "reviewed cache receiver path to the recorded WinHTTP import sites",
+      "source": {
+        "configuredListRva": 42533688,
+        "effectiveUrlState": "depends-on-cache-source-configuration",
+        "modeSelectedUrls": [
+          {
+            "referenceRva": 26152293,
+            "stringRva": 33594808,
+            "url": "https://content.warframe.com"
+          },
+          {
+            "referenceRva": 26152336,
+            "stringRva": 33632288,
+            "url": "https://content-test.warframe.com"
+          },
+          {
+            "referenceRva": 26152379,
+            "stringRva": 33632328,
+            "url": "https://content-dev.warframe.com"
+          }
+        ],
+        "modeSelectionCondition": "runtime selection may override the supplied list",
+        "modeSelectorRva": 26152224,
+        "selectionRva": 18494816
+      },
+      "status": "recorded-cache-request-flow",
+      "unresolved": [
+        "active source configuration",
+        "asset key domains",
+        "other indirect transport reachability"
+      ],
+      "urlRecord": {
+        "basePathOffset": 784,
+        "hostOffset": 16,
+        "parserRva": 24447168,
+        "portOffset": 1044,
+        "schemeSelectorOffset": 1040,
+        "stride": 1056
+      }
+    }
+  },
+  "socketSites": [
+    {
+      "import": "ws2_32.dll!#19",
+      "siteRva": 1703728,
+      "ownerRva": 1695104,
+      "classification": "Asynchronous TCP worker sends queued string data. Higher-level protocol unresolved.",
+      "localIdaEvidence": "ida-0x14019dd80.json"
+    },
+    {
+      "import": "ws2_32.dll!#19",
+      "siteRva": 31292424,
+      "ownerRva": 31292016,
+      "classification": "Zero-length socket operation.",
+      "localIdaEvidence": null
+    },
+    {
+      "import": "ws2_32.dll!#19",
+      "siteRva": 31292824,
+      "ownerRva": 31292016,
+      "classification": "Zero-length socket operation.",
+      "localIdaEvidence": null
+    },
+    {
+      "import": "ws2_32.dll!#19",
+      "siteRva": 31298438,
+      "ownerRva": 31298208,
+      "classification": "One-byte socket signal.",
+      "localIdaEvidence": null
+    },
+    {
+      "import": "ws2_32.dll!#19",
+      "siteRva": 31300780,
+      "ownerRva": 31299808,
+      "classification": "One-byte socket signal.",
+      "localIdaEvidence": null
+    },
+    {
+      "import": "ws2_32.dll!#19",
+      "siteRva": 31427373,
+      "ownerRva": 31426880,
+      "classification": "Nine-byte IPv4 loopback setup message.",
+      "localIdaEvidence": null
+    },
+    {
+      "import": "ws2_32.dll!#19",
+      "siteRva": 31476625,
+      "ownerRva": 31476512,
+      "classification": "Shared socket transport wrapper. Higher-level caller depends on dispatch.",
+      "localIdaEvidence": null
+    },
+    {
+      "import": "ws2_32.dll!#19",
+      "siteRva": 33301565,
+      "ownerRva": 33301520,
+      "classification": "Socket BIO write forwards caller buffer and length.",
+      "localIdaEvidence": null
+    },
+    {
+      "import": "ws2_32.dll!#19",
+      "siteRva": 33301883,
+      "ownerRva": 33301808,
+      "classification": "Socket BIO puts forwards a caller-supplied NUL-terminated string.",
+      "localIdaEvidence": "ida-0x141fc2530.json"
+    },
+    {
+      "import": "ws2_32.dll!#20",
+      "siteRva": 5075967,
+      "ownerRva": 5075728,
+      "classification": "NAT-PMP address request, two bytes.",
+      "localIdaEvidence": "ida-0x1404d7310.json"
+    },
+    {
+      "import": "ws2_32.dll!#20",
+      "siteRva": 6820255,
+      "ownerRva": 6820016,
+      "classification": "NAT-PMP mapping request, twelve bytes.",
+      "localIdaEvidence": "ida-0x1406810b0.json"
+    },
+    {
+      "import": "ws2_32.dll!#20",
+      "siteRva": 10979298,
+      "ownerRva": 10979152,
+      "classification": "One-byte datagram.",
+      "localIdaEvidence": "ida-0x140a78750.json"
+    },
+    {
+      "import": "ws2_32.dll!#20",
+      "siteRva": 15108296,
+      "ownerRva": 15107712,
+      "classification": "MatchingService SendJoinRequest datagram.",
+      "localIdaEvidence": "ida-0x140e68680.json"
+    },
+    {
+      "import": "ws2_32.dll!#20",
+      "siteRva": 17939905,
+      "ownerRva": 17939712,
+      "classification": "MatchingService buffered datagram send.",
+      "localIdaEvidence": "ida-0x14111bd00.json"
+    },
+    {
+      "import": "ws2_32.dll!#20",
+      "siteRva": 22012053,
+      "ownerRva": 22011552,
+      "classification": "Session receive/update loop sends queued datagrams, upstream payload varies.",
+      "localIdaEvidence": "ida-0x1414fdea0.json"
+    },
+    {
+      "import": "ws2_32.dll!#20",
+      "siteRva": 26091455,
+      "ownerRva": 26091264,
+      "classification": "Generic datagram from caller buffer, upper layer unresolved.",
+      "localIdaEvidence": "ida-0x1418e1f00.json"
+    },
+    {
+      "import": "ws2_32.dll!#20",
+      "siteRva": 26536297,
+      "ownerRva": 26536176,
+      "classification": "UDPDriver TransportSend wrapper forwards caller buffer.",
+      "localIdaEvidence": "ida-0x14194e8f0.json"
+    }
+  ],
+  "socketBio": {
+    "tableRva": 38918256,
+    "writeSlotRva": 38918280,
+    "putsSlotRva": 38918304,
+    "directBioConstructorCallerRva": 16832462
+  },
+  "reviewedQueueRequests": [
+    {
+      "baseSource": {
+        "appendCallRva": 20531365,
+        "byteCountOffset": 1200,
+        "entrySize": 16,
+        "kind": "GameConfig string array",
+        "lookupCallRva": 20531319,
+        "outOfRangeFallbackIndex": 0,
+        "pointerOffset": 1192,
+        "runtimeValues": "unresolved",
+        "selectorCallRva": 20531308
+      },
+      "decodedAppend": "worldState.php?l=",
+      "decoderCallRva": 20531431,
+      "method": "GET",
+      "relativePath": "worldState.php",
+      "scope": "reviewed native URL argument before runtime rewrites",
+      "submitRva": 20531503,
+      "suffix": {
+        "appendCallRva": 20531451,
+        "globalRva": 42525824,
+        "kind": "interned-config-value",
+        "languageInitializer": {
+          "globalStoreRva": 869199,
+          "initializerCallRva": 22522482,
+          "symbolizeCallRva": 22522456
+        }
+      }
+    },
+    {
+      "baseSource": {
+        "appendCallRva": 1982361,
+        "byteCountOffset": 1200,
+        "entrySize": 16,
+        "kind": "GameConfig string array",
+        "lookupCallRva": 1982315,
+        "outOfRangeFallbackIndex": 0,
+        "pointerOffset": 1192,
+        "runtimeValues": "unresolved",
+        "selectorCallRva": 1982304
+      },
+      "decodedAppend": "getGuildAds.php",
+      "decoderCallRva": 1982414,
+      "method": "GET",
+      "relativePath": "getGuildAds.php",
+      "scope": "reviewed native URL argument before runtime rewrites",
+      "submitRva": 1982536,
+      "suffix": {
+        "appendCallRva": 1982484,
+        "argumentIndex": 4,
+        "branchRva": 1982422,
+        "kind": "optional-numeric-filter",
+        "queryPrefix": "?tier="
+      }
+    },
+    {
+      "bodyFieldOffset": 1064,
+      "bridgeFlags": 3,
+      "closingBraceAppendCallRva": 11114268,
+      "nativeMethod": "POST",
+      "postFieldsOptionCallRva": 2283026,
+      "queueBodyCopyCallRva": 7008068,
+      "scope": "successful native serialization and HTTP setup with its nonempty JSON body",
+      "selector": 2,
+      "serializerFinalizerCallRva": 1449128,
+      "submitRva": 1449241,
+      "url": "https://api.twitch.tv/helix/entitlements/drops?fulfillment_status=FULFILLED"
+    }
+  ]
+}

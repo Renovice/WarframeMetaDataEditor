@@ -1,0 +1,100 @@
+{
+  "scope": "Historical local server log lines. Method and path only. Build, caller, and response are unverified.",
+  "filesScanned": 16,
+  "candidatePaths": 28,
+  "bodyDependentPaths": [
+    "gardening.php",
+    "iceBladeChallenge.php",
+    "inventorySlots.php",
+    "sell.php",
+    "setHubNpcCustomizations.php",
+    "setShipCustomizations.php",
+    "setVesselCustomization.php"
+  ],
+  "observedPaths": 6,
+  "bodyDependentPathsWithPost": [
+    "setVesselCustomization.php",
+    "sell.php"
+  ],
+  "neverObservedPaths": [
+    "apartment.php",
+    "asyncMissionAssist.php",
+    "claimJunctionChallengeReward.php",
+    "endlessXp.php",
+    "feedPrince.php",
+    "gardening.php",
+    "guildVaultBonusRewards.php",
+    "iceBladeChallenge.php",
+    "inventorySlots.php",
+    "kuvaPath.php",
+    "renamePet.php",
+    "researchMushroom.php",
+    "resetQuestProgress.php",
+    "saveMiscData.php",
+    "sendEmailItem.php",
+    "setBootLocation.php",
+    "setHubNpcCustomizations.php",
+    "setShipCustomizations.php",
+    "setSupportedSyndicate.php",
+    "updateSongChallenge.php",
+    "upgradeOperator.php",
+    "valenceSwap.php"
+  ],
+  "observations": [
+    {
+      "path": "arcaneCommon.php",
+      "method": "POST",
+      "httpLines": 2,
+      "unknownEndpointWarnings": 0,
+      "files": [
+        "debug.log.2026-11-06"
+      ]
+    },
+    {
+      "path": "setVesselCustomization.php",
+      "method": "POST",
+      "httpLines": 1,
+      "unknownEndpointWarnings": 0,
+      "files": [
+        "debug.log.2026-11-19"
+      ]
+    },
+    {
+      "path": "nemesis.php",
+      "method": "POST",
+      "httpLines": 1,
+      "unknownEndpointWarnings": 0,
+      "files": [
+        "debug.log.2026-10-31"
+      ]
+    },
+    {
+      "path": "sell.php",
+      "method": "POST",
+      "httpLines": 2,
+      "unknownEndpointWarnings": 0,
+      "files": [
+        "debug.log.2026-11-04"
+      ]
+    },
+    {
+      "path": "infestedFoundry.php",
+      "method": "POST",
+      "httpLines": 4,
+      "unknownEndpointWarnings": 0,
+      "files": [
+        "debug.log.2026-11-04"
+      ]
+    },
+    {
+      "path": "descentRewards.php",
+      "method": "POST",
+      "httpLines": 7,
+      "unknownEndpointWarnings": 0,
+      "files": [
+        "debug.log.2026-11-06",
+        "debug.log.2026-11-10"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2002 @@
+{
+  "buildSha256": "da606ad07156e6b921250b49d0fee7ebcf834571410647c805fc9aaed176c19c",
+  "scope": "pinned executable and literal registrations in the local server source",
+  "serverSource": "C:/Users/Bartek/OneDrive/Dokumenter/OpenWF Server 23.09.2026/SpaceNinjaServer/src/routes/api.ts",
+  "serverSourceSha256": "a5e8708226d592fa9bcaa228462b7f05185a96c616d29cbde8e2d8aac8e13d07",
+  "installations": 46,
+  "writers": 44,
+  "distinctPaths": 28,
+  "methodGroups": [
+    {
+      "methodEvidence": "body-capable-method-needs-body-or-flag",
+      "installations": 11
+    },
+    {
+      "methodEvidence": "GET-via-bodyless-ingress",
+      "installations": 5
+    },
+    {
+      "methodEvidence": "POST-force-flag",
+      "installations": 30
+    }
+  ],
+  "pathsWithoutLiteralRegistration": [
+    "sendEmailItem.php"
+  ],
+  "pathsWithoutMatchingForcedMethodRegistration": [],
+  "rows": [
+    {
+      "writerRva": 12969024,
+      "vtableRva": 37703536,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 850070,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 850067,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 850085,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37703536,
+        "writerRva": 12969024
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 12969069,
+        "baseGetterCallRva": 12969058,
+        "decoderCallRva": 12969126,
+        "path": "endlessXp.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 334
+        }
+      ]
+    },
+    {
+      "writerRva": 13421072,
+      "vtableRva": 37704352,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 1301331,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 1301325,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 1301352,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704352,
+        "writerRva": 13421072
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 13421117,
+        "baseGetterCallRva": 13421106,
+        "decoderCallRva": 13421188,
+        "path": "guildVaultBonusRewards.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 362
+        }
+      ]
+    },
+    {
+      "writerRva": 3894400,
+      "vtableRva": 37702896,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 1815509,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "body-capable-method-needs-body-or-flag",
+        "receiverCopyRva": 1815506,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 1815529,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702896,
+        "writerRva": 3894400
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 3894445,
+        "baseGetterCallRva": 3894434,
+        "decoderCallRva": 3894516,
+        "path": "setHubNpcCustomizations.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 419
+        }
+      ]
+    },
+    {
+      "writerRva": 1313392,
+      "vtableRva": 37704416,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 3103459,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 3103453,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 3103480,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704416,
+        "writerRva": 1313392
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 1313437,
+        "baseGetterCallRva": 1313426,
+        "decoderCallRva": 1313508,
+        "path": "guildVaultBonusRewards.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 362
+        }
+      ]
+    },
+    {
+      "writerRva": 15029200,
+      "vtableRva": 37706016,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 4172627,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 4172621,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 4172639,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706016,
+        "writerRva": 15029200
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 15029245,
+        "baseGetterCallRva": 15029234,
+        "decoderCallRva": 15029316,
+        "path": "sendEmailItem.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": []
+    },
+    {
+      "writerRva": 22508992,
+      "vtableRva": 37706336,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 4353907,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 4353901,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 4353927,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706336,
+        "writerRva": 22508992
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 22509037,
+        "baseGetterCallRva": 22509026,
+        "decoderCallRva": 22509094,
+        "path": "kuvaPath.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 373
+        }
+      ]
+    },
+    {
+      "writerRva": 17186000,
+      "vtableRva": 37709120,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 4458407,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 4458404,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 4458419,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37709120,
+        "writerRva": 17186000
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 17186045,
+        "baseGetterCallRva": 17186034,
+        "decoderCallRva": 17186116,
+        "path": "valenceSwap.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 452
+        }
+      ]
+    },
+    {
+      "writerRva": 18230128,
+      "vtableRva": 37702336,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 4854757,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 4854754,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 4854778,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702336,
+        "writerRva": 18230128
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 18230180,
+        "baseGetterCallRva": 18230169,
+        "decoderCallRva": 18230251,
+        "path": "asyncMissionAssist.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 307
+        }
+      ]
+    },
+    {
+      "writerRva": 17451552,
+      "vtableRva": 37706208,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 4951811,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 4951805,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 4951823,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706208,
+        "writerRva": 17451552
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 17451597,
+        "baseGetterCallRva": 17451586,
+        "decoderCallRva": 17451654,
+        "path": "kuvaPath.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 373
+        }
+      ]
+    },
+    {
+      "writerRva": 22436400,
+      "vtableRva": 37706592,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 5655356,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "body-capable-method-needs-body-or-flag",
+        "receiverCopyRva": 5655353,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 5655376,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706592,
+        "writerRva": 22436400
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 22436445,
+        "baseGetterCallRva": 22436434,
+        "decoderCallRva": 22436516,
+        "path": "iceBladeChallenge.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 366
+        }
+      ]
+    },
+    {
+      "writerRva": 1840624,
+      "vtableRva": 37704928,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 7022035,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 7022029,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 7022054,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704928,
+        "writerRva": 1840624
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 1840669,
+        "baseGetterCallRva": 1840658,
+        "decoderCallRva": 1840740,
+        "path": "infestedFoundry.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 368
+        }
+      ]
+    },
+    {
+      "writerRva": 21511856,
+      "vtableRva": 37705952,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 7151034,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "body-capable-method-needs-body-or-flag",
+        "receiverCopyRva": 7151028,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 7151060,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37705952,
+        "writerRva": 21511856
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 21511901,
+        "baseGetterCallRva": 21511890,
+        "decoderCallRva": 21511958,
+        "path": "sell.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 409
+        }
+      ]
+    },
+    {
+      "writerRva": 19239936,
+      "vtableRva": 37703728,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 8824505,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "body-capable-method-needs-body-or-flag",
+        "receiverCopyRva": 8824502,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 8824517,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37703728,
+        "writerRva": 19239936
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 19239981,
+        "baseGetterCallRva": 19239970,
+        "decoderCallRva": 19240038,
+        "path": "gardening.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 343
+        }
+      ]
+    },
+    {
+      "writerRva": 19037024,
+      "vtableRva": 37703792,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 11652169,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "body-capable-method-needs-body-or-flag",
+        "receiverCopyRva": 11652166,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 11652181,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37703792,
+        "writerRva": 19037024
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 19037069,
+        "baseGetterCallRva": 19037058,
+        "decoderCallRva": 19037126,
+        "path": "gardening.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 343
+        }
+      ]
+    },
+    {
+      "writerRva": 8146576,
+      "vtableRva": 37704656,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 12688563,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 12688557,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 12688575,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704656,
+        "writerRva": 8146576
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 8146621,
+        "baseGetterCallRva": 8146610,
+        "decoderCallRva": 8146706,
+        "path": "claimJunctionChallengeReward.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 311
+        }
+      ]
+    },
+    {
+      "writerRva": 13309488,
+      "vtableRva": 37705248,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 12704384,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 12704381,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 12704399,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37705248,
+        "writerRva": 13309488
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 13309533,
+        "baseGetterCallRva": 13309522,
+        "decoderCallRva": 13309604,
+        "path": "infestedFoundry.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 368
+        }
+      ]
+    },
+    {
+      "writerRva": 25253424,
+      "vtableRva": 37709184,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 12751227,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 12751224,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 12751246,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37709184,
+        "writerRva": 25253424
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 25253469,
+        "baseGetterCallRva": 25253458,
+        "decoderCallRva": 25253540,
+        "path": "arcaneCommon.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 303
+        }
+      ]
+    },
+    {
+      "writerRva": 12710384,
+      "vtableRva": 37706272,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 12999283,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 12999277,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 12999295,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706272,
+        "writerRva": 12710384
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 12710429,
+        "baseGetterCallRva": 12710418,
+        "decoderCallRva": 12710486,
+        "path": "kuvaPath.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 373
+        }
+      ]
+    },
+    {
+      "writerRva": 6370928,
+      "vtableRva": 37705888,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 13458627,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "body-capable-method-needs-body-or-flag",
+        "receiverCopyRva": 13458621,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 13458639,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37705888,
+        "writerRva": 6370928
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 6370973,
+        "baseGetterCallRva": 6370962,
+        "decoderCallRva": 6371044,
+        "path": "inventorySlots.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 371
+        }
+      ]
+    },
+    {
+      "writerRva": 21088000,
+      "vtableRva": 37703472,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 13521451,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 13521448,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 13521463,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37703472,
+        "writerRva": 21088000
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 21088045,
+        "baseGetterCallRva": 21088034,
+        "decoderCallRva": 21088116,
+        "path": "updateSongChallenge.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 448
+        }
+      ]
+    },
+    {
+      "writerRva": 24727472,
+      "vtableRva": 37705056,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 14011017,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 14011014,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 14011029,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37705056,
+        "writerRva": 24727472
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 24727517,
+        "baseGetterCallRva": 24727506,
+        "decoderCallRva": 24727588,
+        "path": "infestedFoundry.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 368
+        }
+      ]
+    },
+    {
+      "writerRva": 1425824,
+      "vtableRva": 37708432,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 14099427,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 14099421,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 14099439,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37708432,
+        "writerRva": 1425824
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 1425878,
+        "baseGetterCallRva": 1425867,
+        "decoderCallRva": 1425935,
+        "path": "nemesis.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 384
+        }
+      ]
+    },
+    {
+      "writerRva": 17363216,
+      "vtableRva": 37704864,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 14249995,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 14249992,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 14250007,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704864,
+        "writerRva": 17363216
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 17363261,
+        "baseGetterCallRva": 17363250,
+        "decoderCallRva": 17363332,
+        "path": "infestedFoundry.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 368
+        }
+      ]
+    },
+    {
+      "writerRva": 8083168,
+      "vtableRva": 37705184,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 14542155,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 14542152,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 14542169,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37705184,
+        "writerRva": 8083168
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 8083213,
+        "baseGetterCallRva": 8083202,
+        "decoderCallRva": 8083284,
+        "path": "infestedFoundry.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 368
+        }
+      ]
+    },
+    {
+      "writerRva": 19198208,
+      "vtableRva": 37702704,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 14756768,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "body-capable-method-needs-body-or-flag",
+        "receiverCopyRva": 14756765,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 14756784,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702704,
+        "writerRva": 19198208
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 19198253,
+        "baseGetterCallRva": 19198242,
+        "decoderCallRva": 19198324,
+        "path": "setShipCustomizations.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 421
+        }
+      ]
+    },
+    {
+      "writerRva": 14590128,
+      "vtableRva": 37704992,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 14768953,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 14768950,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 14768965,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704992,
+        "writerRva": 14590128
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 14590173,
+        "baseGetterCallRva": 14590162,
+        "decoderCallRva": 14590244,
+        "path": "infestedFoundry.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 368
+        }
+      ]
+    },
+    {
+      "writerRva": 13139728,
+      "vtableRva": 37706144,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 15073766,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 15073763,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 15073781,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706144,
+        "writerRva": 13139728
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 13139773,
+        "baseGetterCallRva": 13139762,
+        "decoderCallRva": 13139844,
+        "path": "descentRewards.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 330
+        }
+      ]
+    },
+    {
+      "writerRva": 10430448,
+      "vtableRva": 37706080,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 16660147,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 16660141,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 16660167,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706080,
+        "writerRva": 10430448
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 10430493,
+        "baseGetterCallRva": 10430482,
+        "decoderCallRva": 10430564,
+        "path": "descentRewards.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 330
+        }
+      ]
+    },
+    {
+      "writerRva": 24251920,
+      "vtableRva": 37708576,
+      "installation": {
+        "bodySelector": {
+          "constant": false,
+          "slotOffset": 8,
+          "targetRva": 788512
+        },
+        "constructorCallRva": 16715147,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "GET-via-bodyless-ingress",
+        "receiverCopyRva": 16715144,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 16715159,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37708576,
+        "writerRva": 24251920
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 24251977,
+        "baseGetterCallRva": 24251966,
+        "decoderCallRva": 24252048,
+        "path": "resetQuestProgress.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "GET",
+          "line": 273
+        }
+      ]
+    },
+    {
+      "writerRva": 8492080,
+      "vtableRva": 37702960,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 17265019,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "body-capable-method-needs-body-or-flag",
+        "receiverCopyRva": 17265016,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 17265038,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702960,
+        "writerRva": 8492080
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 8492125,
+        "baseGetterCallRva": 8492114,
+        "decoderCallRva": 8492196,
+        "path": "setVesselCustomization.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 425
+        }
+      ]
+    },
+    {
+      "writerRva": 7019664,
+      "vtableRva": 37703600,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 18737715,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 18737709,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 18737735,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37703600,
+        "writerRva": 7019664
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 7019709,
+        "baseGetterCallRva": 7019698,
+        "decoderCallRva": 7019766,
+        "path": "endlessXp.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 334
+        }
+      ]
+    },
+    {
+      "writerRva": 20453264,
+      "vtableRva": 37708896,
+      "installation": {
+        "bodySelector": {
+          "constant": false,
+          "slotOffset": 8,
+          "targetRva": 788512
+        },
+        "constructorCallRva": 19777842,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "GET-via-bodyless-ingress",
+        "receiverCopyRva": 19777836,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 19777862,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37708896,
+        "writerRva": 20453264
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 20453321,
+        "baseGetterCallRva": 20453310,
+        "decoderCallRva": 20453392,
+        "path": "setSupportedSyndicate.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "GET",
+          "line": 279
+        }
+      ]
+    },
+    {
+      "writerRva": 6018080,
+      "vtableRva": 37706528,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 19852298,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 19852295,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 19852317,
+        "validationSelector": {
+          "constant": null,
+          "slotOffset": 48,
+          "targetRva": 23712128
+        },
+        "vtableRva": 37706528,
+        "writerRva": 6018080
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 6018125,
+        "baseGetterCallRva": 6018114,
+        "decoderCallRva": 6018196,
+        "path": "saveMiscData.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 406
+        }
+      ]
+    },
+    {
+      "writerRva": 24899856,
+      "vtableRva": 37702768,
+      "installation": {
+        "bodySelector": {
+          "constant": false,
+          "slotOffset": 8,
+          "targetRva": 788512
+        },
+        "constructorCallRva": 20273099,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "GET-via-bodyless-ingress",
+        "receiverCopyRva": 20273096,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 20273113,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702768,
+        "writerRva": 24899856
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 24899906,
+        "baseGetterCallRva": 24899895,
+        "decoderCallRva": 24899963,
+        "path": "apartment.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "GET",
+          "line": 218
+        }
+      ]
+    },
+    {
+      "writerRva": 25956864,
+      "vtableRva": 37709056,
+      "installation": {
+        "bodySelector": {
+          "constant": false,
+          "slotOffset": 8,
+          "targetRva": 788512
+        },
+        "constructorCallRva": 20464339,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "GET-via-bodyless-ingress",
+        "receiverCopyRva": 20464333,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 20464351,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37709056,
+        "writerRva": 25956864
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 25956921,
+        "baseGetterCallRva": 25956910,
+        "decoderCallRva": 25956992,
+        "path": "upgradeOperator.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "GET",
+          "line": 287
+        }
+      ]
+    },
+    {
+      "writerRva": 5525712,
+      "vtableRva": 37702832,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 20765091,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "body-capable-method-needs-body-or-flag",
+        "receiverCopyRva": 20765085,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 20765110,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702832,
+        "writerRva": 5525712
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 5525757,
+        "baseGetterCallRva": 5525746,
+        "decoderCallRva": 5525828,
+        "path": "setShipCustomizations.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 421
+        }
+      ]
+    },
+    {
+      "writerRva": 23192400,
+      "vtableRva": 37705120,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 20961739,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 20961736,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 20961751,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37705120,
+        "writerRva": 23192400
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 23192445,
+        "baseGetterCallRva": 23192434,
+        "decoderCallRva": 23192516,
+        "path": "infestedFoundry.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 368
+        }
+      ]
+    },
+    {
+      "writerRva": 24692448,
+      "vtableRva": 37702400,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 21023995,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 21023992,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 21024016,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702400,
+        "writerRva": 24692448
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 24692526,
+        "baseGetterCallRva": 24692515,
+        "decoderCallRva": 24692597,
+        "path": "asyncMissionAssist.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 307
+        }
+      ]
+    },
+    {
+      "writerRva": 8511104,
+      "vtableRva": 37704800,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 21416150,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 21416147,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 21416162,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704800,
+        "writerRva": 8511104
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 8511149,
+        "baseGetterCallRva": 8511138,
+        "decoderCallRva": 8511220,
+        "path": "infestedFoundry.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 368
+        }
+      ]
+    },
+    {
+      "writerRva": 14225584,
+      "vtableRva": 37706400,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 21528659,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 21528653,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 21528680,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706400,
+        "writerRva": 14225584
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 14225633,
+        "baseGetterCallRva": 14225622,
+        "decoderCallRva": 14225692,
+        "path": "feedPrince.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 337
+        }
+      ]
+    },
+    {
+      "writerRva": 23790880,
+      "vtableRva": 37706464,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 22907846,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 22907843,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 22907858,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706464,
+        "writerRva": 23790880
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 23790925,
+        "baseGetterCallRva": 23790914,
+        "decoderCallRva": 23790996,
+        "path": "researchMushroom.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 401
+        }
+      ]
+    },
+    {
+      "writerRva": 12710384,
+      "vtableRva": 37706272,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 23486795,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 23486792,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 23486807,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706272,
+        "writerRva": 12710384
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 12710429,
+        "baseGetterCallRva": 12710418,
+        "decoderCallRva": 12710486,
+        "path": "kuvaPath.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 373
+        }
+      ]
+    },
+    {
+      "writerRva": 12447616,
+      "vtableRva": 37704240,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 24396859,
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 24396856,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 24396878,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704240,
+        "writerRva": 12447616
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 12447661,
+        "baseGetterCallRva": 12447650,
+        "decoderCallRva": 12447718,
+        "path": "renamePet.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 399
+        }
+      ]
+    },
+    {
+      "writerRva": 20995232,
+      "vtableRva": 37708752,
+      "installation": {
+        "bodySelector": {
+          "constant": false,
+          "slotOffset": 8,
+          "targetRva": 788512
+        },
+        "constructorCallRva": 24866915,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "GET-via-bodyless-ingress",
+        "receiverCopyRva": 24866909,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 24866927,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37708752,
+        "writerRva": 20995232
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 20995286,
+        "baseGetterCallRva": 20995275,
+        "decoderCallRva": 20995357,
+        "path": "setBootLocation.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "GET",
+          "line": 277
+        }
+      ]
+    },
+    {
+      "writerRva": 22436400,
+      "vtableRva": 37706592,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 25022297,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "body-capable-method-needs-body-or-flag",
+        "receiverCopyRva": 25022294,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 25022315,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706592,
+        "writerRva": 22436400
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 22436445,
+        "baseGetterCallRva": 22436434,
+        "decoderCallRva": 22436516,
+        "path": "iceBladeChallenge.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 366
+        }
+      ]
+    },
+    {
+      "writerRva": 16999120,
+      "vtableRva": 37703664,
+      "installation": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "constructorCallRva": 25969307,
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "body-capable-method-needs-body-or-flag",
+        "receiverCopyRva": 25969304,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 25969319,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37703664,
+        "writerRva": 16999120
+      },
+      "urlOutput": {
+        "baseDecodeCallRva": 16999165,
+        "baseGetterCallRva": 16999154,
+        "decoderCallRva": 16999222,
+        "path": "gardening.php",
+        "routeTerminator": "?",
+        "scope": "decoder writes directly into the Execute URL output argument"
+      },
+      "literalServerRegistrations": [
+        {
+          "method": "POST",
+          "line": 343
+        }
+      ]
+    }
+  ]
+}

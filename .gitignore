@@ -29,6 +29,7 @@ data/
 **/*.jsonl
 updater/runs/
 work/
+/RESEARCH/artifacts/
 
 # --- Third-party reference source (upstreams noted in EDITOR_NOTES.md §7) ---
 reference/

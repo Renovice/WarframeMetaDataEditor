@@ -1,0 +1,7 @@
+{
+  "source": "installed client Cache.Windows via Cache.ReadLuaBodies",
+  "tocSha256": "14f3d67d0e73d7ea4783e464e3f0ce87a9248ea7f2c9b8abace9505264f88ff7",
+  "cacheSha256": "9e97dabe1bb1421905233a0cd2a406e3ac537fad2a29278fcfafdb2376ff3b2f",
+  "luaBodies": 5481,
+  "format": "Repeated little-endian u32 UTF-8 path length, u32 body length, UTF-8 path bytes and raw Lua body bytes."
+}

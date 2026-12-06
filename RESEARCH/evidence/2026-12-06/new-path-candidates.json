@@ -1,0 +1,862 @@
+[
+  {
+    "producerRva": 978256,
+    "submitRva": 980909,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 980797,
+      "delimiterAtDecoder": true,
+      "relativePath": "login.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 980797,
+      "decoderCallRvas": [
+        980797
+      ],
+      "path": "login.php",
+      "receiverFieldWriteRvas": [
+        980848
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            980866
+          ],
+          "writeRva": 980894
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 6521904,
+    "submitRva": 6522288,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "virtual-url-writer-runtime-target"
+      ],
+      "decoderCallRva": 6522101,
+      "delimiterAtDecoder": true,
+      "relativePath": "guildTech.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": {
+      "candidateTargetRva": 15459312,
+      "decoderCallRva": 6522101,
+      "decoderCallRvas": [
+        6522101
+      ],
+      "path": "guildTech.php",
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            6522249
+          ],
+          "writeRva": 6522273
+        }
+      ],
+      "virtualCallRvas": [
+        6522127
+      ]
+    },
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": null,
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 7352672,
+    "submitRva": 7353291,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "virtual-url-writer-runtime-target",
+        "temporary-buffer-write-alias"
+      ],
+      "decoderCallRva": 7352841,
+      "delimiterAtDecoder": true,
+      "relativePath": "setDojoComponentColors.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": {
+      "candidateTargetRva": 15459312,
+      "decoderCallRva": 7352841,
+      "decoderCallRvas": [
+        7352841
+      ],
+      "path": "setDojoComponentColors.php",
+      "temporaryBufferWriteRvas": [
+        7353027
+      ],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            7353253
+          ],
+          "writeRva": 7353276
+        }
+      ],
+      "virtualCallRvas": [
+        7352859
+      ]
+    },
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": null,
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 8649952,
+    "submitRva": 8650975,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 8650443,
+      "delimiterAtDecoder": true,
+      "relativePath": "findSessions.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 8650443,
+      "decoderCallRvas": [
+        8650443
+      ],
+      "path": "findSessions.php",
+      "receiverFieldWriteRvas": [
+        8650660,
+        8650720,
+        8650731,
+        8650819,
+        8650837,
+        8650874,
+        8650886,
+        8650909
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            8650945
+          ],
+          "writeRva": 8650960
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 9080832,
+    "submitRva": 9081411,
+    "pathnameEvidence": null,
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": null,
+    "helperPathLead": {
+      "blockers": [
+        "reference-count-write-alias"
+      ],
+      "bridgeUrlLoadRva": 9081406,
+      "decoderCallRva": 9081300,
+      "path": "authorizeNewHwid.php",
+      "scope": "reviewed inline or heap string copied to the bridge URL argument",
+      "stockServiceBaseTables": null,
+      "stringCopyCallRva": 9081381
+    }
+  },
+  {
+    "producerRva": 9142528,
+    "submitRva": 9143032,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 9142773,
+      "delimiterAtDecoder": true,
+      "relativePath": "newItemsStatus.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 9142773,
+      "decoderCallRvas": [
+        9142773
+      ],
+      "path": "newItemsStatus.php",
+      "receiverFieldWriteRvas": [
+        9142857
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            9142993
+          ],
+          "writeRva": 9143017
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 9265920,
+    "submitRva": 9268520,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 9268391,
+      "delimiterAtDecoder": true,
+      "relativePath": "updateQuest.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 9268391,
+      "decoderCallRvas": [
+        9268391
+      ],
+      "path": "updateQuest.php",
+      "receiverFieldWriteRvas": [
+        9268439,
+        9268460
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            9268476
+          ],
+          "writeRva": 9268488
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 11230816,
+    "submitRva": 11231988,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 11231194,
+      "delimiterAtDecoder": true,
+      "relativePath": "shipGroupedDecorations.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 11231194,
+      "decoderCallRvas": [
+        11231194
+      ],
+      "path": "shipGroupedDecorations.php",
+      "receiverFieldWriteRvas": [
+        11231698,
+        11231876,
+        11231890,
+        11231904,
+        11231926,
+        11231945,
+        11231953,
+        11231961
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            11231922
+          ],
+          "writeRva": 11231969
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 13124272,
+    "submitRva": 13124843,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "virtual-url-writer-runtime-target",
+        "temporary-buffer-write-alias"
+      ],
+      "decoderCallRva": 13124441,
+      "delimiterAtDecoder": true,
+      "relativePath": "setDojoComponentColors.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": {
+      "candidateTargetRva": 15459312,
+      "decoderCallRva": 13124441,
+      "decoderCallRvas": [
+        13124441
+      ],
+      "path": "setDojoComponentColors.php",
+      "temporaryBufferWriteRvas": [
+        13124579
+      ],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            13124805
+          ],
+          "writeRva": 13124828
+        }
+      ],
+      "virtualCallRvas": [
+        13124459
+      ]
+    },
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": null,
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 13245184,
+    "submitRva": 13246054,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 13245371,
+      "delimiterAtDecoder": true,
+      "relativePath": "signupSteam.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 13245371,
+      "decoderCallRvas": [
+        13245371
+      ],
+      "path": "signupSteam.php",
+      "receiverFieldWriteRvas": [
+        13245975
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            13246017
+          ],
+          "writeRva": 13246040
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 15427568,
+    "submitRva": 15429111,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "virtual-url-writer-runtime-target",
+        "temporary-buffer-write-alias"
+      ],
+      "decoderCallRva": 15427892,
+      "delimiterAtDecoder": true,
+      "relativePath": "placeDecoInComponent.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": {
+      "candidateTargetRva": 15459312,
+      "decoderCallRva": 15427892,
+      "decoderCallRvas": [
+        15427892
+      ],
+      "path": "placeDecoInComponent.php",
+      "temporaryBufferWriteRvas": [
+        15428977,
+        15428980
+      ],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            15429089
+          ],
+          "writeRva": 15429097
+        }
+      ],
+      "virtualCallRvas": [
+        15427911
+      ]
+    },
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": null,
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 15477584,
+    "submitRva": 15478490,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "virtual-url-writer-runtime-target"
+      ],
+      "decoderCallRva": 15477950,
+      "delimiterAtDecoder": true,
+      "relativePath": "contributeToVault.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": {
+      "candidateTargetRva": 15459312,
+      "decoderCallRva": 15477950,
+      "decoderCallRvas": [
+        15477950
+      ],
+      "path": "contributeToVault.php",
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            15478451
+          ],
+          "writeRva": 15478475
+        }
+      ],
+      "virtualCallRvas": [
+        15477976
+      ]
+    },
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": null,
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 15510336,
+    "submitRva": 15511129,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "temporary-buffer-write-alias"
+      ],
+      "decoderCallRva": 15510584,
+      "delimiterAtDecoder": true,
+      "relativePath": "getAlliance.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": {
+      "decoderCallRva": 15510584,
+      "decoderCallRvas": [
+        15510584
+      ],
+      "path": "getAlliance.php",
+      "temporaryBufferWriteRvas": [
+        15510824,
+        15510827
+      ],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            15511091
+          ],
+          "writeRva": 15511114
+        }
+      ]
+    },
+    "receiverWriteCandidate": null,
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 18392448,
+    "submitRva": 18393558,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias",
+        "temporary-buffer-write-alias"
+      ],
+      "decoderCallRva": 18392735,
+      "delimiterAtDecoder": true,
+      "relativePath": "shipDecorations.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 18392735,
+      "decoderCallRvas": [
+        18392735
+      ],
+      "path": "shipDecorations.php",
+      "receiverFieldWriteRvas": [
+        18393016
+      ],
+      "temporaryBufferWriteRvas": [
+        18393315,
+        18393320,
+        18393325,
+        18393459
+      ],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            18393520
+          ],
+          "writeRva": 18393543
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 19194400,
+    "submitRva": 19195322,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 19194579,
+      "delimiterAtDecoder": true,
+      "relativePath": "signupEpic.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 19194579,
+      "decoderCallRvas": [
+        19194579
+      ],
+      "path": "signupEpic.php",
+      "receiverFieldWriteRvas": [
+        19195242
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            19195284
+          ],
+          "writeRva": 19195307
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 19844224,
+    "submitRva": 19845177,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "path-boundary-unproven",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 19845104,
+      "delimiterAtDecoder": false,
+      "relativePath": "dedicatedLogin.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 19845104,
+      "decoderCallRvas": [
+        19845104
+      ],
+      "path": "dedicatedLogin.php",
+      "receiverFieldWriteRvas": [
+        19845116
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            19845133
+          ],
+          "writeRva": 19845162
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 21623584,
+    "submitRva": 21624583,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 21623909,
+      "delimiterAtDecoder": true,
+      "relativePath": "shipGroupedDecorations.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 21623909,
+      "decoderCallRvas": [
+        21623909
+      ],
+      "path": "shipGroupedDecorations.php",
+      "receiverFieldWriteRvas": [
+        21624148
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            21624545
+          ],
+          "writeRva": 21624568
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 21873536,
+    "submitRva": 21873998,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 21873833,
+      "delimiterAtDecoder": true,
+      "relativePath": "generateReferCode.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 21873833,
+      "decoderCallRvas": [
+        21873833
+      ],
+      "path": "generateReferCode.php",
+      "receiverFieldWriteRvas": [
+        21873917
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            21873959
+          ],
+          "writeRva": 21873983
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 21903856,
+    "submitRva": 21905110,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias"
+      ],
+      "decoderCallRva": 21904667,
+      "delimiterAtDecoder": true,
+      "relativePath": "addToGuild.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": {
+      "decoderCallRva": 21904667,
+      "decoderCallRvas": [
+        21904667
+      ],
+      "path": "addToGuild.php",
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            21905072
+          ],
+          "writeRva": 21905095
+        }
+      ]
+    },
+    "receiverWriteCandidate": null,
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 22081696,
+    "submitRva": 22083371,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 22082003,
+      "delimiterAtDecoder": true,
+      "relativePath": "shipDecorations.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 22082003,
+      "decoderCallRvas": [
+        22082003
+      ],
+      "path": "shipDecorations.php",
+      "receiverFieldWriteRvas": [
+        22082923,
+        22083086,
+        22083107,
+        22083122,
+        22083137,
+        22083148,
+        22083155,
+        22083170,
+        22083185,
+        22083194
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            22083334
+          ],
+          "writeRva": 22083357
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 24990816,
+    "submitRva": 24993137,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 24992991,
+      "delimiterAtDecoder": true,
+      "relativePath": "updateChallengeProgress.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 24992991,
+      "decoderCallRvas": [
+        24992991
+      ],
+      "path": "updateChallengeProgress.php",
+      "receiverFieldWriteRvas": [
+        24993061
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            24993085
+          ],
+          "writeRva": 24993114
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 25525408,
+    "submitRva": 25526553,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 25525714,
+      "delimiterAtDecoder": true,
+      "relativePath": "shipDecorations.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 25525714,
+      "decoderCallRvas": [
+        25525714
+      ],
+      "path": "shipDecorations.php",
+      "receiverFieldWriteRvas": [
+        25526421,
+        25526435,
+        25526449,
+        25526462,
+        25526484,
+        25526498,
+        25526517,
+        25526525
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            25526480
+          ],
+          "writeRva": 25526533
+        }
+      ]
+    },
+    "helperPathLead": null
+  },
+  {
+    "producerRva": 25628208,
+    "submitRva": 25628768,
+    "pathnameEvidence": {
+      "blockers": [
+        "reference-count-write-alias",
+        "receiver-field-write-alias"
+      ],
+      "decoderCallRva": 25628521,
+      "delimiterAtDecoder": true,
+      "relativePath": "referFriend.php",
+      "scope": "decoded relative path at queue argument"
+    },
+    "virtualUrlWriterCandidate": null,
+    "referenceCountPathCandidate": null,
+    "receiverWriteCandidate": {
+      "decoderCallRva": 25628521,
+      "decoderCallRvas": [
+        25628521
+      ],
+      "path": "referFriend.php",
+      "receiverFieldWriteRvas": [
+        25628687
+      ],
+      "temporaryBufferWriteRvas": [],
+      "unresolvedCallbackWrites": [
+        {
+          "pointerLoadRvas": [
+            25628729
+          ],
+          "writeRva": 25628753
+        }
+      ]
+    },
+    "helperPathLead": null
+  }
+]

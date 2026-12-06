@@ -162,3 +162,16 @@ display-name aliases are reported rather than converted into invented internal p
 `SERVER_DATA_UPDATE_ARCHITECTURE.md` defines the source hierarchy, required module contract, complete
 planned table families, cosmetic compatibility/Arsenal-discovery boundary, and hash-triggered update
 workflow.
+
+### Pre-launch review and endpoint coverage
+
+Run the updater's `scan` against the installed game and server checkout. The offline review writes `prelaunch-review.json` with quest and script observations and endpoint literals. On the next build, pass `--reference-review <previous-run>/prelaunch-review.json` to compare observations.
+The scan also writes `endpoint-coverage.json`. This joins literal method/path registrations from the two /api routers to PHP literals, native SWIG command names and existing OpenWF debug logs. It stores request counts by method/path only. Historical logs may include other builds or callers. A bare Lua name and a matching native command spelling are leads for investigation. Pass a prior run's prelaunch review to compare native command names if that run also contains the coverage report. Dynamic paths, command-to-URL dispatch and routes outside /api need additional evidence.
+
+The native endpoint map uses the Rust scanner built and packaged with the updater. Building requires Cargo and a Windows Rust toolchain. The packaged updater runs the scanner directly. It reads Warframe.x64.exe offline and writes native-endpoint-map.json. The map locates the bootstrapper HTTP call signature, checks instruction boundaries using Windows unwind ranges, and records code references to request-related diagnostic strings. New diagnostic strings can appear before OpenWF has a route. Compare reports made with the same analyzer version; a diagnostic match alone does not identify a URL. An absent, ambiguous or unavailable native analysis is reported explicitly.
+
+Keep the latest run directory and pass its prelaunch-review.json to the next scan. endpoint-coverage.json carries forward historical method/path pairs across log rotation and lists newly observed pairs. Counts describe currently readable logs; they are not added across overlapping scans.
+
+The native endpoint report includes a `requestLedger` with build-specific RVA records for discovered transports, call edges and constructors. It also includes historical HTTP observations, evidence hashes and open proof obligations. Constructor counts are counts of recorded instruction sites, including assembled-path candidates. The ledger currently reports incomplete while transport closure and independent verification are open.
+
+The scan verifies recorded native instruction sites and input hashes. To repeat the check against a saved run, use `openwf-native-endpoints.exe verify-ledger <Warframe.x64.exe> <native-endpoint-map.json> <endpoint-coverage.json>` with the original prelaunch review beside the coverage report. The command checks the Lua archive pins and replays the ledger against those inputs. The result `recorded-sites-verified` applies to evidence present in the report. Coverage certification remains incomplete while transport or dispatch is open.

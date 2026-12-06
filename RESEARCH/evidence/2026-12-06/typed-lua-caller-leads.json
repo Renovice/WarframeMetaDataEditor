@@ -1,0 +1,1143 @@
+{
+  "executableSha256": "da606ad07156e6b921250b49d0fee7ebcf834571410647c805fc9aaed176c19c",
+  "inputBodiesSha256": "8e20620d16c26252bb912fa281e78c912dc127c7e30e133c19f7030682eda893",
+  "luaBodies": 5481,
+  "rows": [
+    {
+      "candidateNames": [
+        "KuvaKeysConsumeKeyCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42093616,
+          17451552
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathLauncher.lua",
+          "prototype": 6
+        }
+      ],
+      "paths": [
+        "kuvaPath.php"
+      ],
+      "typeHash": "039c90f5"
+    },
+    {
+      "candidateNames": [
+        "RenamePetCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42092720,
+          12447616
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/GeneticLab.lua",
+          "prototype": 67
+        }
+      ],
+      "paths": [
+        "renamePet.php"
+      ],
+      "typeHash": "057790d6"
+    },
+    {
+      "candidateNames": [
+        "SetApartmentCustomization"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42092208,
+          24899856
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ApartmentCustomization.lua",
+          "prototype": 26
+        }
+      ],
+      "paths": [
+        "apartment.php"
+      ],
+      "typeHash": "06e83090"
+    },
+    {
+      "candidateNames": [
+        "FeedPrinceCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42094000,
+          14225584
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/Venus/NokkoColony/NokkoVendor.lua",
+          "prototype": 7
+        }
+      ],
+      "paths": [
+        "feedPrince.php"
+      ],
+      "typeHash": "12abf1d8"
+    },
+    {
+      "candidateNames": [
+        "RemoveArchonCrystalUpgradeCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42096304,
+          17363216
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "prototype": 176
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "prototype": 392
+        }
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typeHash": "12b6e205"
+    },
+    {
+      "candidateNames": [
+        "InventoryExpansionCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42092976,
+          6370928
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/Background.lua",
+          "prototype": 16
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/Dojo/ResearchSelection.lua",
+          "prototype": 79
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/GeneticLab.lua",
+          "prototype": 9
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/RailjackLoadOut.lua",
+          "prototype": 141
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ModularWeaponCrafting.lua",
+          "prototype": 48
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/DiegeticFoundry.lua",
+          "prototype": 135
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/LoadOutSelect.lua",
+          "prototype": 84
+        }
+      ],
+      "paths": [
+        "inventorySlots.php"
+      ],
+      "typeHash": "1c82bc95"
+    },
+    {
+      "candidateNames": [
+        "SetVesselCustomizationCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42092592,
+          8492080
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/MotorcycleCustomization.lua",
+          "prototype": 7
+        }
+      ],
+      "paths": [
+        "setVesselCustomization.php"
+      ],
+      "typeHash": "1d779783"
+    },
+    {
+      "candidateNames": [
+        "KuvaKeysGetKeyCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42093872,
+          22508992
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathLauncher.lua",
+          "prototype": 11
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathAcquire.lua",
+          "prototype": 5
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathAcquire.lua",
+          "prototype": 6
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/SixStackSetup.lua",
+          "prototype": 73
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/SixStackSetup.lua",
+          "prototype": 74
+        }
+      ],
+      "paths": [
+        "kuvaPath.php"
+      ],
+      "typeHash": "1f61c7cb"
+    },
+    {
+      "candidateNames": [
+        "SetShipCustomizationsCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42092080,
+          19198208
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/PlayerShip.lua",
+          "prototype": 64
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/LisetCustomization.lua",
+          "prototype": 10
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/LisetCustomization.lua",
+          "prototype": 12
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/LisetCustomization.lua",
+          "prototype": 46
+        }
+      ],
+      "paths": [
+        "setShipCustomizations.php"
+      ],
+      "typeHash": "2174199c"
+    },
+    {
+      "candidateNames": [
+        "KuvaKeysRefreshKeysCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42093744,
+          12710384
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathLauncher.lua",
+          "prototype": 11
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathAcquire.lua",
+          "prototype": 4
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathAcquire.lua",
+          "prototype": 5
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathAcquire.lua",
+          "prototype": 12
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/SixStackSetup.lua",
+          "prototype": 76
+        }
+      ],
+      "paths": [
+        "kuvaPath.php"
+      ],
+      "typeHash": "240d3723"
+    },
+    {
+      "candidateNames": [
+        "ResetQuestProgressCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42094640,
+          24251920
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/EndOfQuest.lua",
+          "prototype": 18
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/EndOfQuest.lua",
+          "prototype": 27
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/Codex.lua",
+          "prototype": 238
+        }
+      ],
+      "paths": [
+        "resetQuestProgress.php"
+      ],
+      "typeHash": "2b4c7e21"
+    },
+    {
+      "candidateNames": [
+        "AddCompletedSongCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42095152,
+          21088000
+        ]
+      ],
+      "luaReferences": null,
+      "paths": [
+        "updateSongChallenge.php"
+      ],
+      "typeHash": "2d0b7163"
+    },
+    {
+      "candidateNames": [
+        "SaveMiscAccountDataCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42094256,
+          6018080
+        ]
+      ],
+      "luaReferences": null,
+      "paths": [
+        "saveMiscData.php"
+      ],
+      "typeHash": "301dd69c"
+    },
+    {
+      "candidateNames": [
+        "SetHubNpcCustomizationCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42092464,
+          3894400
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/NPC/HubNpcCustomizations.lua",
+          "prototype": 3
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/EntratiVendorCust.lua",
+          "prototype": 8
+        }
+      ],
+      "paths": [
+        "setHubNpcCustomizations.php"
+      ],
+      "typeHash": "3defc720"
+    },
+    {
+      "candidateNames": [
+        "InstallArcaneCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42096048,
+          25253424
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ThemedArcaneManager.lua",
+          "prototype": 65
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ThemedArcaneManager.lua",
+          "prototype": 68
+        }
+      ],
+      "paths": [
+        "arcaneCommon.php"
+      ],
+      "typeHash": "4502887b"
+    },
+    {
+      "candidateNames": [
+        "ContributeToInfestedFoundryCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42096688,
+          24727472
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "prototype": 27
+        }
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typeHash": "4acfed1b"
+    },
+    {
+      "candidateNames": [
+        "ClaimGuildVaultBonusRewardsCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42097712,
+          1313392
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/Clan.lua",
+          "prototype": 160
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/Clan.lua",
+          "prototype": 205
+        }
+      ],
+      "paths": [
+        "guildVaultBonusRewards.php"
+      ],
+      "typeHash": "4f95dc39"
+    },
+    {
+      "candidateNames": [
+        "HarvestedAllPlantsCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42095664,
+          19239936
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/Zariman/Gardening.lua",
+          "prototype": 11
+        }
+      ],
+      "paths": [
+        "gardening.php"
+      ],
+      "typeHash": "5113fd6b"
+    },
+    {
+      "candidateNames": [
+        "RefreshHarvestedPlantsCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42095792,
+          19037024
+        ]
+      ],
+      "luaReferences": null,
+      "paths": [
+        "gardening.php"
+      ],
+      "typeHash": "5e47cca9"
+    },
+    {
+      "candidateNames": [
+        "SearchAsyncMissionAssistCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42097456,
+          24692448
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/Quests/TauPrequel/SomaticBearer.lua",
+          "prototype": 15
+        }
+      ],
+      "paths": [
+        "asyncMissionAssist.php"
+      ],
+      "typeHash": "5e63f2cb"
+    },
+    {
+      "candidateNames": [
+        "ApplyArchonCrystalUpgradeCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42096176,
+          8511104
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "prototype": 177
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "prototype": 380
+        }
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typeHash": "6a3fac3a"
+    },
+    {
+      "candidateNames": [
+        "RollGuildVaultBonusRewardsCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42097584,
+          13421072
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/Clan.lua",
+          "prototype": 151
+        }
+      ],
+      "paths": [
+        "guildVaultBonusRewards.php"
+      ],
+      "typeHash": "86bf34b1"
+    },
+    {
+      "candidateNames": [
+        "ValenceSwapOperationCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42095920,
+          17186000
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/DiegeticUpgradeCards.lua",
+          "prototype": 321
+        }
+      ],
+      "paths": [
+        "valenceSwap.php"
+      ],
+      "typeHash": "8855e9c5"
+    },
+    {
+      "candidateNames": [
+        "ChangeInfestedFoundryNameCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42096432,
+          1840624
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/Events/NidusReleaseAlchemyChair.lua",
+          "prototype": 15
+        }
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typeHash": "888040e4"
+    },
+    {
+      "candidateNames": [
+        "ApplyHelminthUpgradeCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42096944,
+          8083168
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "prototype": 129
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "prototype": 399
+        }
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typeHash": "8b63c4ad"
+    },
+    {
+      "candidateNames": [
+        "SendEmailItemCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42093232,
+          15029200
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/Events/NW3Investigation.lua",
+          "prototype": 7
+        }
+      ],
+      "paths": [
+        "sendEmailItem.php"
+      ],
+      "typeHash": "8f22796f"
+    },
+    {
+      "candidateNames": [
+        "RollEndlessXpRewardsCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42095280,
+          12969024
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/DuviriEndlessSetup.lua",
+          "prototype": 51
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/DuviriEndlessSetup.lua",
+          "prototype": 52
+        }
+      ],
+      "paths": [
+        "endlessXp.php"
+      ],
+      "typeHash": "92d67dc9"
+    },
+    {
+      "candidateNames": [
+        "ResearchMushroomCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42094128,
+          23790880
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ConquestStickerSelect.lua",
+          "prototype": 42
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ConquestStickerSelect.lua",
+          "prototype": 45
+        }
+      ],
+      "paths": [
+        "researchMushroom.php"
+      ],
+      "typeHash": "9636aac5"
+    },
+    {
+      "candidateNames": [
+        "DescentModeSetUpgradesCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42093488,
+          13139728
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Types/Scripts/Tau/CoH/CoHUpgrades.lua",
+          "prototype": 23
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Types/Scripts/Tau/CoH/CoHMission.lua",
+          "prototype": 4
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Types/Scripts/Tau/CoH/CohProtoframeDialogue.lua",
+          "prototype": 4
+        }
+      ],
+      "paths": [
+        "descentRewards.php"
+      ],
+      "typeHash": "96f1fe6b"
+    },
+    {
+      "candidateNames": [
+        "SellCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42093104,
+          21511856
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/CardUtilitiesRedux.lua",
+          "prototype": 103
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/DiegeticArtifactCards.lua",
+          "prototype": 233
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/InventoryTest.lua",
+          "prototype": 151
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/RailjackCrewMgr.lua",
+          "prototype": 49
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/RailjackLoadOut.lua",
+          "prototype": 150
+        }
+      ],
+      "paths": [
+        "sell.php"
+      ],
+      "typeHash": "9ab413d9"
+    },
+    {
+      "candidateNames": [
+        "SetTailorShopCustomizationsCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42092336,
+          5525712
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/1999/TailorShop.lua",
+          "prototype": 30
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/LisetCustomization.lua",
+          "prototype": 12
+        }
+      ],
+      "paths": [
+        "setShipCustomizations.php"
+      ],
+      "typeHash": "a2e2ba18"
+    },
+    {
+      "candidateNames": [
+        "HarvestPlantCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42095536,
+          16999120
+        ]
+      ],
+      "luaReferences": null,
+      "paths": [
+        "gardening.php"
+      ],
+      "typeHash": "a621d4bf"
+    },
+    {
+      "candidateNames": [
+        "OperatorCustomizationSlotCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42094896,
+          25956864
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ThemedTennoCustomization.lua",
+          "prototype": 262
+        }
+      ],
+      "paths": [
+        "upgradeOperator.php"
+      ],
+      "typeHash": "a8ba4668"
+    },
+    {
+      "candidateNames": [
+        "ClaimEndlessXpRewardsCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42095408,
+          7019664
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/DuviriEndlessSetup.lua",
+          "prototype": 19
+        }
+      ],
+      "paths": [
+        "endlessXp.php"
+      ],
+      "typeHash": "b11d7703"
+    },
+    {
+      "candidateNames": [
+        "DeployAsyncMissionAssistCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42097200,
+          18230128
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/Quests/TauPrequel/SomaticBearer.lua",
+          "prototype": 14
+        }
+      ],
+      "paths": [
+        "asyncMissionAssist.php"
+      ],
+      "typeHash": "b2e8b365"
+    },
+    {
+      "candidateNames": [
+        "DescentModeResetRewardsCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42093360,
+          10430448
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/TauHellTower.lua",
+          "prototype": 50
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/TauHellTower.lua",
+          "prototype": 96
+        }
+      ],
+      "paths": [
+        "descentRewards.php"
+      ],
+      "typeHash": "c8e485fa"
+    },
+    {
+      "candidateNames": [
+        "SetSupportedSyndicateCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42095024,
+          20453264
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ThemedSyndicates.lua",
+          "prototype": 105
+        }
+      ],
+      "paths": [
+        "setSupportedSyndicate.php"
+      ],
+      "typeHash": "cafdca12"
+    },
+    {
+      "candidateNames": [
+        "JunctionChallengeRewardCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42092848,
+          8146576
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ThemedJunctionMenu.lua",
+          "prototype": 5
+        }
+      ],
+      "paths": [
+        "claimJunctionChallengeReward.php"
+      ],
+      "typeHash": "d189c8c1"
+    },
+    {
+      "candidateNames": [
+        "IceBladeAttemptChallengeCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42094384,
+          22436400
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Types/Gameplay/Events/KuvaIceBlade/NarinBlessing.lua",
+          "prototype": 11
+        }
+      ],
+      "paths": [
+        "iceBladeChallenge.php"
+      ],
+      "typeHash": "d492031b"
+    },
+    {
+      "candidateNames": [
+        "UnlockAbilityOverrideCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42096816,
+          23192400
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "prototype": 63
+        }
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typeHash": "d6d8f2c9"
+    },
+    {
+      "candidateNames": [
+        "NemesisWeaponFusionOperationCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42094512,
+          1425824
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/DiegeticUpgradeCards.lua",
+          "prototype": 351
+        }
+      ],
+      "paths": [
+        "nemesis.php"
+      ],
+      "typeHash": "dafb5186"
+    },
+    {
+      "candidateNames": [
+        "UploadHelminthUpgradeOfferingsCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42097072,
+          13309488
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "prototype": 152
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "prototype": 378
+        }
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typeHash": "e83b1eda"
+    },
+    {
+      "candidateNames": [
+        "SetBootLocationCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42094768,
+          20995232
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/MapRedux.lua",
+          "prototype": 204
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/1999/RetroMap.lua",
+          "prototype": 28
+        },
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Scripts/Quests/ZarimanQuest/ZarimanQuest.lua",
+          "prototype": 11
+        }
+      ],
+      "paths": [
+        "setBootLocation.php"
+      ],
+      "typeHash": "ec8684b9"
+    },
+    {
+      "candidateNames": [
+        "RushAbilityOverrideUnlockCommand"
+      ],
+      "descriptorAndWriterRvas": [
+        [
+          42096560,
+          14590128
+        ]
+      ],
+      "luaReferences": [
+        {
+          "hasExecuteInPrototype": true,
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "prototype": 69
+        }
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typeHash": "f2e45e03"
+    }
+  ],
+  "scope": "typed command name constants; same-prototype Execute is a caller lead",
+  "unparsedLuaBodies": []
+}

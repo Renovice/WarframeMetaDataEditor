@@ -1,0 +1,2241 @@
+{
+  "executableSha256": "da606ad07156e6b921250b49d0fee7ebcf834571410647c805fc9aaed176c19c",
+  "installations": 46,
+  "factoryLinkedInstallations": 46,
+  "uniqueFactories": 44,
+  "uniqueDescriptorRows": 44,
+  "idaFactoryCrossCheckedInstallations": 13,
+  "previouslyBodyDependentInstallations": 11,
+  "sharedNativeBodyFlow": {
+    "bridgeEnqueueCallRva": 23627213,
+    "bridgeSubmitRva": 25141311,
+    "initializedHeaderLength": "key-size + 9",
+    "scope": "pinned native flow with a successfully finalized nonempty body at setup",
+    "serializerCallRva": 25141203,
+    "serializerSlotOffset": 40,
+    "whenBodyEmptyAndForcePostClear": {
+      "emptyBodyFlagBranchRva": 2282598,
+      "getOptionCallRva": 2283048,
+      "method": "GET"
+    },
+    "whenBodyPreserved": {
+      "condition": "successful serialization preserves its initialized nonempty header through HTTP setup",
+      "finalLengthSetRva": 7816631,
+      "method": "POST",
+      "postFieldsOptionCallRva": 2283026,
+      "queueBodyCopyRva": 16380328
+    },
+    "writerBodyFieldOffset": 1072,
+    "writerFinalizerCallRva": 25141211,
+    "writerInitializerCallRva": 25141187
+  },
+  "rows": [
+    {
+      "path": "endlessXp.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 23825376,
+        "constructorCallRva": 850070,
+        "constructorRva": 850032,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28978115,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42095280,
+                "factoryPointerRva": 42095296,
+                "typeHash": "92d67dc9"
+              }
+            ],
+            "factoryRva": 28977488
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 850067,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 850085,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37703536,
+        "writerRva": 12969024
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "guildVaultBonusRewards.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 23760224,
+        "constructorCallRva": 1301331,
+        "constructorRva": 1301312,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28978443,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42097584,
+                "factoryPointerRva": 42097600,
+                "typeHash": "86bf34b1"
+              }
+            ],
+            "factoryRva": 28978192
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 1301325,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 1301352,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704352,
+        "writerRva": 13421072
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "setHubNpcCustomizations.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 21582368,
+        "constructorCallRva": 1815509,
+        "constructorRva": 1815472,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28981595,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42092464,
+                "factoryPointerRva": 42092480,
+                "typeHash": "3defc720"
+              }
+            ],
+            "factoryRva": 28981264
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "POST-when-finalized-body-reaches-HTTP-setup",
+        "receiverCopyRva": 1815506,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 1815529,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702896,
+        "writerRva": 3894400
+      },
+      "serializerEvidence": "ida-0x141495220.json",
+      "idaFactoryCrossChecks": [
+        {
+          "constructorEvidence": "constructor-xrefs-0x1401bb3b0.json",
+          "descriptorEvidence": "factory-xrefs-0x141ba3810.json",
+          "factoryCallVa": "0x141ba395b",
+          "descriptorFactoryPointerVa": "0x1428247c0"
+        }
+      ]
+    },
+    {
+      "path": "guildVaultBonusRewards.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 8088992,
+        "constructorCallRva": 3103459,
+        "constructorRva": 3103440,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28961099,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42097712,
+                "factoryPointerRva": 42097728,
+                "typeHash": "4f95dc39"
+              }
+            ],
+            "factoryRva": 28960848
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 3103453,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 3103480,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704416,
+        "writerRva": 1313392
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "sendEmailItem.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 22792976,
+        "constructorCallRva": 4172627,
+        "constructorRva": 4172608,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28980524,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42093232,
+                "factoryPointerRva": 42093248,
+                "typeHash": "8f22796f"
+              }
+            ],
+            "factoryRva": 28980256
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 4172621,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 4172639,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706016,
+        "writerRva": 15029200
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "kuvaPath.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 19083888,
+        "constructorCallRva": 4353907,
+        "constructorRva": 4353888,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28971404,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42093872,
+                "factoryPointerRva": 42093888,
+                "typeHash": "1f61c7cb"
+              }
+            ],
+            "factoryRva": 28971152
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 4353901,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 4353927,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706336,
+        "writerRva": 22508992
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "valenceSwap.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 20144688,
+        "constructorCallRva": 4458407,
+        "constructorRva": 4458368,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28985860,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42095920,
+                "factoryPointerRva": 42095936,
+                "typeHash": "8855e9c5"
+              }
+            ],
+            "factoryRva": 28985536
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 4458404,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 4458419,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37709120,
+        "writerRva": 17186000
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "asyncMissionAssist.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 8767312,
+        "constructorCallRva": 4854757,
+        "constructorRva": 4854720,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28964239,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42097200,
+                "factoryPointerRva": 42097216,
+                "typeHash": "b2e8b365"
+              }
+            ],
+            "factoryRva": 28963856
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 4854754,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 4854778,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702336,
+        "writerRva": 18230128
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "kuvaPath.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 16967840,
+        "constructorCallRva": 4951811,
+        "constructorRva": 4951792,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28971106,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42093616,
+                "factoryPointerRva": 42093632,
+                "typeHash": "039c90f5"
+              }
+            ],
+            "factoryRva": 28970848
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 4951805,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 4951823,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706208,
+        "writerRva": 17451552
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "iceBladeChallenge.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 23304912,
+        "constructorCallRva": 5655356,
+        "constructorRva": 5655328,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28969019,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42094384,
+                "factoryPointerRva": 42094400,
+                "typeHash": "d492031b"
+              }
+            ],
+            "factoryRva": 28968480
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "POST-when-finalized-body-reaches-HTTP-setup",
+        "receiverCopyRva": 5655353,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 5655376,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706592,
+        "writerRva": 22436400
+      },
+      "serializerEvidence": "ida-0x141639ad0.json",
+      "idaFactoryCrossChecks": [
+        {
+          "constructorEvidence": "constructor-xrefs-0x140564b20.json",
+          "descriptorEvidence": "factory-xrefs-0x141ba0620.json",
+          "factoryCallVa": "0x141ba083b",
+          "descriptorFactoryPointerVa": "0x142824f40"
+        }
+      ]
+    },
+    {
+      "path": "infestedFoundry.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 12367536,
+        "constructorCallRva": 7022035,
+        "constructorRva": 7022016,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28960278,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42096432,
+                "factoryPointerRva": 42096448,
+                "typeHash": "888040e4"
+              }
+            ],
+            "factoryRva": 28960016
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 7022029,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 7022054,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704928,
+        "writerRva": 1840624
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "sell.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 20502144,
+        "constructorCallRva": 7151034,
+        "constructorRva": 7150992,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28980146,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42093104,
+                "factoryPointerRva": 42093120,
+                "typeHash": "9ab413d9"
+              }
+            ],
+            "factoryRva": 28979888
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "POST-when-finalized-body-reaches-HTTP-setup",
+        "receiverCopyRva": 7151028,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 7151060,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37705952,
+        "writerRva": 21511856
+      },
+      "serializerEvidence": "ida-0x14138d680.json",
+      "idaFactoryCrossChecks": [
+        {
+          "constructorEvidence": "constructor-xrefs-0x1406d1d90.json",
+          "descriptorEvidence": "factory-xrefs-0x141ba32b0.json",
+          "factoryCallVa": "0x141ba33b2",
+          "descriptorFactoryPointerVa": "0x142824a40"
+        }
+      ]
+    },
+    {
+      "path": "gardening.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 25918176,
+        "constructorCallRva": 8824505,
+        "constructorRva": 8824496,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28968436,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42095664,
+                "factoryPointerRva": 42095680,
+                "typeHash": "5113fd6b"
+              }
+            ],
+            "factoryRva": 28968208
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "POST-when-finalized-body-reaches-HTTP-setup",
+        "receiverCopyRva": 8824502,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 8824517,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37703728,
+        "writerRva": 19239936
+      },
+      "serializerEvidence": "ida-0x1418b7ae0.json",
+      "idaFactoryCrossChecks": [
+        {
+          "constructorEvidence": "constructor-xrefs-0x14086a6b0.json",
+          "descriptorEvidence": "factory-xrefs-0x141ba0510.json",
+          "factoryCallVa": "0x141ba05f4",
+          "descriptorFactoryPointerVa": "0x142825440"
+        }
+      ]
+    },
+    {
+      "path": "gardening.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 25742512,
+        "constructorCallRva": 11652169,
+        "constructorRva": 11652160,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28975860,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42095792,
+                "factoryPointerRva": 42095808,
+                "typeHash": "5e47cca9"
+              }
+            ],
+            "factoryRva": 28975632
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "POST-when-finalized-body-reaches-HTTP-setup",
+        "receiverCopyRva": 11652166,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 11652181,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37703792,
+        "writerRva": 19037024
+      },
+      "serializerEvidence": "ida-0x14188ccb0.json",
+      "idaFactoryCrossChecks": [
+        {
+          "constructorEvidence": "constructor-xrefs-0x140b1cc40.json",
+          "descriptorEvidence": "factory-xrefs-0x141ba2210.json",
+          "factoryCallVa": "0x141ba22f4",
+          "descriptorFactoryPointerVa": "0x1428254c0"
+        }
+      ]
+    },
+    {
+      "path": "claimJunctionChallengeReward.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 5620512,
+        "constructorCallRva": 12688563,
+        "constructorRva": 12688544,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28970133,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42092848,
+                "factoryPointerRva": 42092864,
+                "typeHash": "d189c8c1"
+              }
+            ],
+            "factoryRva": 28969856
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 12688557,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 12688575,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704656,
+        "writerRva": 8146576
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "infestedFoundry.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 19267120,
+        "constructorCallRva": 12704384,
+        "constructorRva": 12704336,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28985475,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42097072,
+                "factoryPointerRva": 42097088,
+                "typeHash": "e83b1eda"
+              }
+            ],
+            "factoryRva": 28984992
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 12704381,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 12704399,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37705248,
+        "writerRva": 13309488
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "arcaneCommon.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 9393936,
+        "constructorCallRva": 12751227,
+        "constructorRva": 12751200,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28969497,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42096048,
+                "factoryPointerRva": 42096064,
+                "typeHash": "4502887b"
+              }
+            ],
+            "factoryRva": 28969216
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 12751224,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 12751246,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37709184,
+        "writerRva": 25253424
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "kuvaPath.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 9953424,
+        "constructorCallRva": 12999283,
+        "constructorRva": 12999264,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28971723,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42093744,
+                "factoryPointerRva": 42093760,
+                "typeHash": "240d3723"
+              }
+            ],
+            "factoryRva": 28971456
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 12999277,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 12999295,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706272,
+        "writerRva": 12710384
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "inventorySlots.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 12281312,
+        "constructorCallRva": 13458627,
+        "constructorRva": 13458608,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28969810,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42092976,
+                "factoryPointerRva": 42092992,
+                "typeHash": "1c82bc95"
+              }
+            ],
+            "factoryRva": 28969552
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "POST-when-finalized-body-reaches-HTTP-setup",
+        "receiverCopyRva": 13458621,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 13458639,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37705888,
+        "writerRva": 6370928
+      },
+      "serializerEvidence": "ida-0x140bb65e0.json",
+      "idaFactoryCrossChecks": [
+        {
+          "constructorEvidence": "constructor-xrefs-0x140cd5cb0.json",
+          "descriptorEvidence": "factory-xrefs-0x141ba0a50.json",
+          "factoryCallVa": "0x141ba0b52",
+          "descriptorFactoryPointerVa": "0x1428249c0"
+        }
+      ]
+    },
+    {
+      "path": "updateSongChallenge.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 13960272,
+        "constructorCallRva": 13521451,
+        "constructorRva": 13521424,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28957442,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42095152,
+                "factoryPointerRva": 42095168,
+                "typeHash": "2d0b7163"
+              }
+            ],
+            "factoryRva": 28957152
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 13521448,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 13521463,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37703472,
+        "writerRva": 21088000
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "infestedFoundry.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 9490880,
+        "constructorCallRva": 14011017,
+        "constructorRva": 14011008,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28961572,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42096688,
+                "factoryPointerRva": 42096704,
+                "typeHash": "4acfed1b"
+              }
+            ],
+            "factoryRva": 28961344
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 14011014,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 14011029,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37705056,
+        "writerRva": 24727472
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "nemesis.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": null,
+        "constructorCallRva": 14099427,
+        "constructorRva": 14099408,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28973730,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42094512,
+                "factoryPointerRva": 42094528,
+                "typeHash": "dafb5186"
+              }
+            ],
+            "factoryRva": 28973472
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 14099421,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 14099439,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37708432,
+        "writerRva": 1425824
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "infestedFoundry.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 13084592,
+        "constructorCallRva": 14249995,
+        "constructorRva": 14249968,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28976185,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42096304,
+                "factoryPointerRva": 42096320,
+                "typeHash": "12b6e205"
+              }
+            ],
+            "factoryRva": 28975904
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 14249992,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 14250007,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704864,
+        "writerRva": 17363216
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "infestedFoundry.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 14342672,
+        "constructorCallRva": 14542155,
+        "constructorRva": 14542112,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28959352,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42096944,
+                "factoryPointerRva": 42096960,
+                "typeHash": "8b63c4ad"
+              }
+            ],
+            "factoryRva": 28958592
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 14542152,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 14542169,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37705184,
+        "writerRva": 8083168
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": [
+        {
+          "constructorEvidence": "constructor-xrefs-0x140dde520.json",
+          "descriptorEvidence": "factory-xrefs-0x141b9df80.json",
+          "factoryCallVa": "0x141b9e278",
+          "descriptorFactoryPointerVa": "0x142825940"
+        }
+      ]
+    },
+    {
+      "path": "setShipCustomizations.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 16562112,
+        "constructorCallRva": 14756768,
+        "constructorRva": 14756720,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28981975,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42092080,
+                "factoryPointerRva": 42092096,
+                "typeHash": "2174199c"
+              }
+            ],
+            "factoryRva": 28981648
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "POST-when-finalized-body-reaches-HTTP-setup",
+        "receiverCopyRva": 14756765,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 14756784,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702704,
+        "writerRva": 19198208
+      },
+      "serializerEvidence": "ida-0x140fcb7c0.json",
+      "idaFactoryCrossChecks": [
+        {
+          "constructorEvidence": "constructor-xrefs-0x140e12b70.json",
+          "descriptorEvidence": "factory-xrefs-0x141ba3990.json",
+          "factoryCallVa": "0x141ba3ad7",
+          "descriptorFactoryPointerVa": "0x142824640"
+        }
+      ]
+    },
+    {
+      "path": "infestedFoundry.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": null,
+        "constructorCallRva": 14768953,
+        "constructorRva": 14768944,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28978724,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42096560,
+                "factoryPointerRva": 42096576,
+                "typeHash": "f2e45e03"
+              }
+            ],
+            "factoryRva": 28978496
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 14768950,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 14768965,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704992,
+        "writerRva": 14590128
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "descentRewards.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 6895632,
+        "constructorCallRva": 15073766,
+        "constructorRva": 15073728,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28965235,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42093488,
+                "factoryPointerRva": 42093504,
+                "typeHash": "96f1fe6b"
+              }
+            ],
+            "factoryRva": 28964608
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 15073763,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 15073781,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706144,
+        "writerRva": 13139728
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "descentRewards.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 17626448,
+        "constructorCallRva": 16660147,
+        "constructorRva": 16660128,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28964562,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42093360,
+                "factoryPointerRva": 42093376,
+                "typeHash": "c8e485fa"
+              }
+            ],
+            "factoryRva": 28964304
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 16660141,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 16660167,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706080,
+        "writerRva": 10430448
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "resetQuestProgress.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": false,
+          "slotOffset": 8,
+          "targetRva": 788512
+        },
+        "bodySerializerRva": null,
+        "constructorCallRva": 16715147,
+        "constructorRva": 16715120,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28977307,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42094640,
+                "factoryPointerRva": 42094656,
+                "typeHash": "2b4c7e21"
+              }
+            ],
+            "factoryRva": 28977008
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "GET-via-bodyless-ingress",
+        "receiverCopyRva": 16715144,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 16715159,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37708576,
+        "writerRva": 24251920
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "setVesselCustomization.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 21917776,
+        "constructorCallRva": 17265019,
+        "constructorRva": 17264992,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28982923,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42092592,
+                "factoryPointerRva": 42092608,
+                "typeHash": "1d779783"
+              }
+            ],
+            "factoryRva": 28982640
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "POST-when-finalized-body-reaches-HTTP-setup",
+        "receiverCopyRva": 17265016,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 17265038,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702960,
+        "writerRva": 8492080
+      },
+      "serializerEvidence": "ida-0x1414e7050.json",
+      "idaFactoryCrossChecks": [
+        {
+          "constructorEvidence": "constructor-xrefs-0x141077160.json",
+          "descriptorEvidence": "factory-xrefs-0x141ba3d70.json",
+          "factoryCallVa": "0x141ba3e8b",
+          "descriptorFactoryPointerVa": "0x142824840"
+        }
+      ]
+    },
+    {
+      "path": "endlessXp.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 16597472,
+        "constructorCallRva": 18737715,
+        "constructorRva": 18737696,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28960802,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42095408,
+                "factoryPointerRva": 42095424,
+                "typeHash": "b11d7703"
+              }
+            ],
+            "factoryRva": 28960544
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 18737709,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 18737735,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37703600,
+        "writerRva": 7019664
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "setSupportedSyndicate.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": false,
+          "slotOffset": 8,
+          "targetRva": 788512
+        },
+        "bodySerializerRva": null,
+        "constructorCallRva": 19777842,
+        "constructorRva": 19777824,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28982288,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42095024,
+                "factoryPointerRva": 42095040,
+                "typeHash": "cafdca12"
+              }
+            ],
+            "factoryRva": 28982032
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "GET-via-bodyless-ingress",
+        "receiverCopyRva": 19777836,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 19777862,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37708896,
+        "writerRva": 20453264
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "saveMiscData.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 5170832,
+        "constructorCallRva": 19852298,
+        "constructorRva": 19852272,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28979059,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42094256,
+                "factoryPointerRva": 42094272,
+                "typeHash": "301dd69c"
+              }
+            ],
+            "factoryRva": 28978768
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 19852295,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 19852317,
+        "validationSelector": {
+          "constant": null,
+          "slotOffset": 48,
+          "targetRva": 23712128
+        },
+        "vtableRva": 37706528,
+        "writerRva": 6018080
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "apartment.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": false,
+          "slotOffset": 8,
+          "targetRva": 788512
+        },
+        "bodySerializerRva": null,
+        "constructorCallRva": 20273099,
+        "constructorRva": 20273072,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28980906,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42092208,
+                "factoryPointerRva": 42092224,
+                "typeHash": "06e83090"
+              }
+            ],
+            "factoryRva": 28980624
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "GET-via-bodyless-ingress",
+        "receiverCopyRva": 20273096,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 20273113,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702768,
+        "writerRva": 24899856
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "upgradeOperator.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": false,
+          "slotOffset": 8,
+          "targetRva": 788512
+        },
+        "bodySerializerRva": null,
+        "constructorCallRva": 20464339,
+        "constructorRva": 20464320,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28974251,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42094896,
+                "factoryPointerRva": 42094912,
+                "typeHash": "a8ba4668"
+              }
+            ],
+            "factoryRva": 28973984
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "GET-via-bodyless-ingress",
+        "receiverCopyRva": 20464333,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 20464351,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37709056,
+        "writerRva": 25956864
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "setShipCustomizations.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 23702864,
+        "constructorCallRva": 20765091,
+        "constructorRva": 20765072,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28982594,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42092336,
+                "factoryPointerRva": 42092352,
+                "typeHash": "a2e2ba18"
+              }
+            ],
+            "factoryRva": 28982336
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "POST-when-finalized-body-reaches-HTTP-setup",
+        "receiverCopyRva": 20765085,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 20765110,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702832,
+        "writerRva": 5525712
+      },
+      "serializerEvidence": "ida-0x14169ad50.json",
+      "idaFactoryCrossChecks": [
+        {
+          "constructorEvidence": "constructor-xrefs-0x1413cd990.json",
+          "descriptorEvidence": "factory-xrefs-0x141ba3c40.json",
+          "factoryCallVa": "0x141ba3d42",
+          "descriptorFactoryPointerVa": "0x142824740"
+        }
+      ]
+    },
+    {
+      "path": "infestedFoundry.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 18407232,
+        "constructorCallRva": 20961739,
+        "constructorRva": 20961712,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28984689,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42096816,
+                "factoryPointerRva": 42096832,
+                "typeHash": "d6d8f2c9"
+              }
+            ],
+            "factoryRva": 28984400
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 20961736,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 20961751,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37705120,
+        "writerRva": 23192400
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "asyncMissionAssist.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 17391008,
+        "constructorCallRva": 21023995,
+        "constructorRva": 21023952,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28979591,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42097456,
+                "factoryPointerRva": 42097472,
+                "typeHash": "5e63f2cb"
+              }
+            ],
+            "factoryRva": 28979216
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 21023992,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 21024016,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37702400,
+        "writerRva": 24692448
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "infestedFoundry.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 7140208,
+        "constructorCallRva": 21416150,
+        "constructorRva": 21416112,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28958542,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42096176,
+                "factoryPointerRva": 42096192,
+                "typeHash": "6a3fac3a"
+              }
+            ],
+            "factoryRva": 28958192
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 21416147,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 21416162,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704800,
+        "writerRva": 8511104
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "feedPrince.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 16242864,
+        "constructorCallRva": 21528659,
+        "constructorRva": 21528640,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28965819,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42094000,
+                "factoryPointerRva": 42094016,
+                "typeHash": "12abf1d8"
+              }
+            ],
+            "factoryRva": 28965568
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 21528653,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 21528680,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706400,
+        "writerRva": 14225584
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "researchMushroom.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 18419840,
+        "constructorCallRva": 22907846,
+        "constructorRva": 22907808,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28976960,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42094128,
+                "factoryPointerRva": 42094144,
+                "typeHash": "9636aac5"
+              }
+            ],
+            "factoryRva": 28976624
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 22907843,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 22907858,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706464,
+        "writerRva": 23790880
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "kuvaPath.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 9953424,
+        "constructorCallRva": 23486795,
+        "constructorRva": 23486768,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28972015,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42093744,
+                "factoryPointerRva": 42093760,
+                "typeHash": "240d3723"
+              }
+            ],
+            "factoryRva": 28971456
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 23486792,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 23486807,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706272,
+        "writerRva": 12710384
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": [
+        {
+          "constructorEvidence": "constructor-xrefs-0x141666130.json",
+          "descriptorEvidence": "factory-xrefs-0x141ba11c0.json",
+          "factoryCallVa": "0x141ba13ef",
+          "descriptorFactoryPointerVa": "0x142824cc0"
+        }
+      ]
+    },
+    {
+      "path": "renamePet.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 19546432,
+        "constructorCallRva": 24396859,
+        "constructorRva": 24396832,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28976518,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42092720,
+                "factoryPointerRva": 42092736,
+                "typeHash": "057790d6"
+              }
+            ],
+            "factoryRva": 28976224
+          }
+        ],
+        "forcePostSelector": {
+          "constant": true,
+          "slotOffset": 16,
+          "targetRva": 817120
+        },
+        "methodEvidence": "POST-force-flag",
+        "receiverCopyRva": 24396856,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 24396878,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37704240,
+        "writerRva": 12447616
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "setBootLocation.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": false,
+          "slotOffset": 8,
+          "targetRva": 788512
+        },
+        "bodySerializerRva": null,
+        "constructorCallRva": 24866915,
+        "constructorRva": 24866896,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28981218,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42094768,
+                "factoryPointerRva": 42094784,
+                "typeHash": "ec8684b9"
+              }
+            ],
+            "factoryRva": 28980960
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "GET-via-bodyless-ingress",
+        "receiverCopyRva": 24866909,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 24866927,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37708752,
+        "writerRva": 20995232
+      },
+      "serializerEvidence": null,
+      "idaFactoryCrossChecks": []
+    },
+    {
+      "path": "iceBladeChallenge.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 23304912,
+        "constructorCallRva": 25022297,
+        "constructorRva": 25022288,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28968716,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42094384,
+                "factoryPointerRva": 42094400,
+                "typeHash": "d492031b"
+              }
+            ],
+            "factoryRva": 28968480
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "POST-when-finalized-body-reaches-HTTP-setup",
+        "receiverCopyRva": 25022294,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 25022315,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37706592,
+        "writerRva": 22436400
+      },
+      "serializerEvidence": "ida-0x141639ad0.json",
+      "idaFactoryCrossChecks": [
+        {
+          "constructorEvidence": "constructor-xrefs-0x1417dcf50.json",
+          "descriptorEvidence": "factory-xrefs-0x141ba0620.json",
+          "factoryCallVa": "0x141ba070c",
+          "descriptorFactoryPointerVa": "0x142824f40"
+        }
+      ]
+    },
+    {
+      "path": "gardening.php",
+      "dispatch": {
+        "bodySelector": {
+          "constant": true,
+          "slotOffset": 8,
+          "targetRva": 817120
+        },
+        "bodySerializerRva": 18033184,
+        "constructorCallRva": 25969307,
+        "constructorRva": 25969280,
+        "factoryCandidates": [
+          {
+            "constructorCallRva": 28968154,
+            "descriptors": [
+              {
+                "callbackThunkRva": 27076336,
+                "descriptorRva": 42095536,
+                "factoryPointerRva": 42095552,
+                "typeHash": "a621d4bf"
+              }
+            ],
+            "factoryRva": 28967872
+          }
+        ],
+        "forcePostSelector": {
+          "constant": false,
+          "slotOffset": 16,
+          "targetRva": 788512
+        },
+        "methodEvidence": "POST-when-finalized-body-reaches-HTTP-setup",
+        "receiverCopyRva": 25969304,
+        "runtimeReachability": "unverified",
+        "sameReceiverStore": true,
+        "tableStoreRva": 25969319,
+        "validationSelector": {
+          "constant": true,
+          "slotOffset": 48,
+          "targetRva": 817120
+        },
+        "vtableRva": 37703664,
+        "writerRva": 16999120
+      },
+      "serializerEvidence": "ida-0x141132a20.json",
+      "idaFactoryCrossChecks": [
+        {
+          "constructorEvidence": "constructor-xrefs-0x1418c4280.json",
+          "descriptorEvidence": "factory-xrefs-0x141ba03c0.json",
+          "factoryCallVa": "0x141ba04da",
+          "descriptorFactoryPointerVa": "0x1428253c0"
+        }
+      ]
+    }
+  ]
+}

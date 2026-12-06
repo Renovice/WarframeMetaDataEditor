@@ -1,0 +1,1056 @@
+{
+  "scope": "Static receiver traces through decompiled shipped Lua. Includes straight-line patterns and individually reviewed call chains.",
+  "decompiledScripts": 45,
+  "scopedDescriptors": 44,
+  "descriptorsWithReceiverTraces": 40,
+  "rows": [
+    {
+      "typeHash": "039c90f5",
+      "commandNames": [
+        "KuvaKeysConsumeKeyCommand"
+      ],
+      "paths": [
+        "kuvaPath.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathLauncher.lua",
+          "sourceFile": "024.luau",
+          "bodySha256": "857a2cb666a827bb850b5073c95df7d0897728276650d8448c292196043783e7",
+          "factoryLine": 618,
+          "constructionLine": 638,
+          "executeLine": 641,
+          "review": "Reviewed constructor result and Execute receiver across argument preparation, callbacks and copies."
+        }
+      ]
+    },
+    {
+      "typeHash": "057790d6",
+      "commandNames": [
+        "RenamePetCommand"
+      ],
+      "paths": [
+        "renamePet.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/GeneticLab.lua",
+          "sourceFile": "016.luau",
+          "bodySha256": "37c85e97a7e68abee3855cbfbef9ab6844fe8816a1999642752232099f26aa78",
+          "factoryLine": 2389,
+          "executeLine": 2398
+        }
+      ]
+    },
+    {
+      "typeHash": "06e83090",
+      "commandNames": [
+        "SetApartmentCustomization"
+      ],
+      "paths": [
+        "apartment.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/ApartmentCustomization.lua",
+          "sourceFile": "036.luau",
+          "bodySha256": "4dd31c855576c4999dc086b967a1810682985fcf7101ac27f09d69cf0081acdb",
+          "factoryLine": 824,
+          "executeLine": 832
+        }
+      ]
+    },
+    {
+      "typeHash": "12abf1d8",
+      "commandNames": [
+        "FeedPrinceCommand"
+      ],
+      "paths": [
+        "feedPrince.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Scripts/Venus/NokkoColony/NokkoVendor.lua",
+          "sourceFile": "023.luau",
+          "bodySha256": "3ba569d15daece8a8adbc48ecc8bfa8faa67b86459a4415c2714ad61c469ac9b",
+          "factoryLine": 348,
+          "executeLine": 352
+        }
+      ]
+    },
+    {
+      "typeHash": "12b6e205",
+      "commandNames": [
+        "RemoveArchonCrystalUpgradeCommand"
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typedCallerLeads": 2,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "sourceFile": "020.luau",
+          "bodySha256": "5968c73c9c908227b5a43b0c04eff39e3057ab32512dcb81aa5271d348891451",
+          "factoryLine": 23911,
+          "executeLine": 23917
+        }
+      ]
+    },
+    {
+      "typeHash": "1c82bc95",
+      "commandNames": [
+        "InventoryExpansionCommand"
+      ],
+      "paths": [
+        "inventorySlots.php"
+      ],
+      "typedCallerLeads": 7,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/Background.lua",
+          "sourceFile": "001.luau",
+          "bodySha256": "04ceb14ef6f400cab7c0acf167b6ea62d6f84318e77afb878c0768126ff253ce",
+          "factoryLine": 2158,
+          "executeLine": 2163
+        },
+        {
+          "path": "/Lotus/Interface/DiegeticFoundry.lua",
+          "sourceFile": "037.luau",
+          "bodySha256": "035bc8918a7d5a9c4c3d284a70d9a63af1a4354bc59dee34ea09e86a73b96a87",
+          "factoryLine": 12196,
+          "executeLine": 12202
+        },
+        {
+          "path": "/Lotus/Interface/Dojo/ResearchSelection.lua",
+          "sourceFile": "009.luau",
+          "bodySha256": "0d17aa93120816d9eab2dd8121e4a1bab2b14a9b042bee9087b1f21b35b945bb",
+          "factoryLine": 6332,
+          "executeLine": 6338
+        },
+        {
+          "path": "/Lotus/Interface/GeneticLab.lua",
+          "sourceFile": "016.luau",
+          "bodySha256": "37c85e97a7e68abee3855cbfbef9ab6844fe8816a1999642752232099f26aa78",
+          "factoryLine": 539,
+          "executeLine": 545
+        },
+        {
+          "path": "/Lotus/Interface/LoadOutSelect.lua",
+          "sourceFile": "041.luau",
+          "bodySha256": "eeca036fe8ccbac46a62c46f130b0c1b60c6ac0253e2dd06f362d12b75771205",
+          "factoryLine": 5467,
+          "executeLine": 5473
+        },
+        {
+          "path": "/Lotus/Interface/ModularWeaponCrafting.lua",
+          "sourceFile": "032.luau",
+          "bodySha256": "d94e5d39f12dfb717b1c08543cca1ab1e70aab5e126e0ea47c1f406e5db04817",
+          "factoryLine": 3266,
+          "executeLine": 3271
+        },
+        {
+          "path": "/Lotus/Interface/RailjackLoadOut.lua",
+          "sourceFile": "027.luau",
+          "bodySha256": "a22058e77593a03311d81997d04cf8c8a637119fe7203ec331b2b740ecdbc9a6",
+          "factoryLine": 8202,
+          "executeLine": 8208
+        }
+      ]
+    },
+    {
+      "typeHash": "1d779783",
+      "commandNames": [
+        "SetVesselCustomizationCommand"
+      ],
+      "paths": [
+        "setVesselCustomization.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/MotorcycleCustomization.lua",
+          "sourceFile": "033.luau",
+          "bodySha256": "fd5f1d9f86b811c5a8ae07c3fd3eb7b0299f6be3700f241abba72be1ee05e51b",
+          "factoryLine": 428,
+          "executeLine": 430
+        }
+      ]
+    },
+    {
+      "typeHash": "1f61c7cb",
+      "commandNames": [
+        "KuvaKeysGetKeyCommand"
+      ],
+      "paths": [
+        "kuvaPath.php"
+      ],
+      "typedCallerLeads": 5,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/SixStackSetup.lua",
+          "sourceFile": "031.luau",
+          "bodySha256": "5570bf193901ed949e760f45202562c1b549747326305e1f02584d0cf5e684ac",
+          "factoryLine": 3850,
+          "executeLine": 3856
+        },
+        {
+          "path": "/Lotus/Interface/SixStackSetup.lua",
+          "sourceFile": "031.luau",
+          "bodySha256": "5570bf193901ed949e760f45202562c1b549747326305e1f02584d0cf5e684ac",
+          "factoryLine": 3865,
+          "executeLine": 3867
+        },
+        {
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathAcquire.lua",
+          "sourceFile": "030.luau",
+          "bodySha256": "ca85e026d835ed3cd12dfc0ecdfcaa391859a92b9f67ca90e6312fe5461ed304",
+          "factoryLine": 280,
+          "executeLine": 282
+        },
+        {
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathAcquire.lua",
+          "sourceFile": "030.luau",
+          "bodySha256": "ca85e026d835ed3cd12dfc0ecdfcaa391859a92b9f67ca90e6312fe5461ed304",
+          "factoryLine": 414,
+          "executeLine": 416
+        },
+        {
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathLauncher.lua",
+          "sourceFile": "024.luau",
+          "bodySha256": "857a2cb666a827bb850b5073c95df7d0897728276650d8448c292196043783e7",
+          "factoryLine": 870,
+          "executeLine": 872
+        }
+      ]
+    },
+    {
+      "typeHash": "2174199c",
+      "commandNames": [
+        "SetShipCustomizationsCommand"
+      ],
+      "paths": [
+        "setShipCustomizations.php"
+      ],
+      "typedCallerLeads": 4,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Scripts/PlayerShip.lua",
+          "sourceFile": "006.luau",
+          "bodySha256": "f9f216ad5f68c28bc13da8e635aff622a90d97dc7714939668c9baa0506e6e67",
+          "factoryLine": 5225,
+          "executeLine": 5232
+        }
+      ]
+    },
+    {
+      "typeHash": "240d3723",
+      "commandNames": [
+        "KuvaKeysRefreshKeysCommand"
+      ],
+      "paths": [
+        "kuvaPath.php"
+      ],
+      "typedCallerLeads": 5,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/SixStackSetup.lua",
+          "sourceFile": "031.luau",
+          "bodySha256": "5570bf193901ed949e760f45202562c1b549747326305e1f02584d0cf5e684ac",
+          "factoryLine": 3887,
+          "executeLine": 3889
+        },
+        {
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathAcquire.lua",
+          "sourceFile": "030.luau",
+          "bodySha256": "ca85e026d835ed3cd12dfc0ecdfcaa391859a92b9f67ca90e6312fe5461ed304",
+          "factoryLine": 173,
+          "executeLine": 175
+        },
+        {
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathAcquire.lua",
+          "sourceFile": "030.luau",
+          "bodySha256": "ca85e026d835ed3cd12dfc0ecdfcaa391859a92b9f67ca90e6312fe5461ed304",
+          "factoryLine": 304,
+          "executeLine": 306
+        },
+        {
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathAcquire.lua",
+          "sourceFile": "030.luau",
+          "bodySha256": "ca85e026d835ed3cd12dfc0ecdfcaa391859a92b9f67ca90e6312fe5461ed304",
+          "factoryLine": 782,
+          "executeLine": 784
+        },
+        {
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathLauncher.lua",
+          "sourceFile": "024.luau",
+          "bodySha256": "857a2cb666a827bb850b5073c95df7d0897728276650d8448c292196043783e7",
+          "factoryLine": 791,
+          "executeLine": 793
+        },
+        {
+          "path": "/Lotus/Scripts/KuvaPath/KuvaPathLauncher.lua",
+          "sourceFile": "024.luau",
+          "bodySha256": "857a2cb666a827bb850b5073c95df7d0897728276650d8448c292196043783e7",
+          "factoryLine": 888,
+          "executeLine": 895
+        }
+      ]
+    },
+    {
+      "typeHash": "2b4c7e21",
+      "commandNames": [
+        "ResetQuestProgressCommand"
+      ],
+      "paths": [
+        "resetQuestProgress.php"
+      ],
+      "typedCallerLeads": 3,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/Codex.lua",
+          "sourceFile": "021.luau",
+          "bodySha256": "495a95bb336880822e36639614e8b70fd2d1654482a8a8b5b6f5cb9ad5f88c27",
+          "factoryLine": 19043,
+          "executeLine": 19052
+        },
+        {
+          "path": "/Lotus/Interface/EndOfQuest.lua",
+          "sourceFile": "015.luau",
+          "bodySha256": "d903b5896a81d3778d7c3c69936689243f0d2b0a8543e13243ceecd738a2dac1",
+          "factoryLine": 1638,
+          "executeLine": 1644
+        }
+      ]
+    },
+    {
+      "typeHash": "2d0b7163",
+      "commandNames": [
+        "AddCompletedSongCommand"
+      ],
+      "paths": [
+        "updateSongChallenge.php"
+      ],
+      "typedCallerLeads": 0,
+      "receiverTraces": []
+    },
+    {
+      "typeHash": "301dd69c",
+      "commandNames": [
+        "SaveMiscAccountDataCommand"
+      ],
+      "paths": [
+        "saveMiscData.php"
+      ],
+      "typedCallerLeads": 0,
+      "receiverTraces": []
+    },
+    {
+      "typeHash": "3defc720",
+      "commandNames": [
+        "SetHubNpcCustomizationCommand"
+      ],
+      "paths": [
+        "setHubNpcCustomizations.php"
+      ],
+      "typedCallerLeads": 2,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/EntratiVendorCust.lua",
+          "sourceFile": "025.luau",
+          "bodySha256": "37ddbb519cd0484c8807dacd75183e8866c1fffe83963fb1fb967a66e094eec7",
+          "factoryLine": 386,
+          "executeLine": 393
+        }
+      ]
+    },
+    {
+      "typeHash": "4502887b",
+      "commandNames": [
+        "InstallArcaneCommand"
+      ],
+      "paths": [
+        "arcaneCommon.php"
+      ],
+      "typedCallerLeads": 2,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/ThemedArcaneManager.lua",
+          "sourceFile": "011.luau",
+          "bodySha256": "f52eed7d40132fd0e674f8fea64f6fc152d888e2c8a1e423a0382f289f310f14",
+          "factoryLine": 5338,
+          "executeLine": 5340
+        },
+        {
+          "path": "/Lotus/Interface/ThemedArcaneManager.lua",
+          "sourceFile": "011.luau",
+          "bodySha256": "f52eed7d40132fd0e674f8fea64f6fc152d888e2c8a1e423a0382f289f310f14",
+          "factoryLine": 5506,
+          "executeLine": 5508
+        }
+      ]
+    },
+    {
+      "typeHash": "4acfed1b",
+      "commandNames": [
+        "ContributeToInfestedFoundryCommand"
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "sourceFile": "020.luau",
+          "bodySha256": "5968c73c9c908227b5a43b0c04eff39e3057ab32512dcb81aa5271d348891451",
+          "factoryLine": 1538,
+          "constructionLine": 1540,
+          "executeLine": 1514,
+          "review": "ResourceConversion passes the constructed command to its shared queue helper at line 1486. The helper transfers it from v20 to v19 before Execute."
+        }
+      ]
+    },
+    {
+      "typeHash": "4f95dc39",
+      "commandNames": [
+        "ClaimGuildVaultBonusRewardsCommand"
+      ],
+      "paths": [
+        "guildVaultBonusRewards.php"
+      ],
+      "typedCallerLeads": 2,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/Clan.lua",
+          "sourceFile": "040.luau",
+          "bodySha256": "3e0f791e28704c55d3aa332f842a91e828feae4c5dd42ecafe9921e54d192fa6",
+          "factoryLine": 8524,
+          "executeLine": 8530
+        },
+        {
+          "path": "/Lotus/Interface/Clan.lua",
+          "sourceFile": "040.luau",
+          "bodySha256": "3e0f791e28704c55d3aa332f842a91e828feae4c5dd42ecafe9921e54d192fa6",
+          "factoryLine": 9852,
+          "executeLine": 9858
+        }
+      ]
+    },
+    {
+      "typeHash": "5113fd6b",
+      "commandNames": [
+        "HarvestedAllPlantsCommand"
+      ],
+      "paths": [
+        "gardening.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Scripts/Zariman/Gardening.lua",
+          "sourceFile": "003.luau",
+          "bodySha256": "502ae6738a16448c37ee36f92a40c828ac753af8ad3592d7368eb70c4f739bce",
+          "factoryLine": 920,
+          "executeLine": 925
+        }
+      ]
+    },
+    {
+      "typeHash": "5e47cca9",
+      "commandNames": [
+        "RefreshHarvestedPlantsCommand"
+      ],
+      "paths": [
+        "gardening.php"
+      ],
+      "typedCallerLeads": 0,
+      "receiverTraces": []
+    },
+    {
+      "typeHash": "5e63f2cb",
+      "commandNames": [
+        "SearchAsyncMissionAssistCommand"
+      ],
+      "paths": [
+        "asyncMissionAssist.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Scripts/Quests/TauPrequel/SomaticBearer.lua",
+          "sourceFile": "035.luau",
+          "bodySha256": "37897dbca2b69e0ce897ec158027aa9ce319c0af674d5d596837ed69e4d34f74",
+          "factoryLine": 933,
+          "executeLine": 940
+        }
+      ]
+    },
+    {
+      "typeHash": "6a3fac3a",
+      "commandNames": [
+        "ApplyArchonCrystalUpgradeCommand"
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typedCallerLeads": 2,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "sourceFile": "020.luau",
+          "bodySha256": "5968c73c9c908227b5a43b0c04eff39e3057ab32512dcb81aa5271d348891451",
+          "factoryLine": 23366,
+          "executeLine": 23372
+        }
+      ]
+    },
+    {
+      "typeHash": "86bf34b1",
+      "commandNames": [
+        "RollGuildVaultBonusRewardsCommand"
+      ],
+      "paths": [
+        "guildVaultBonusRewards.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/Clan.lua",
+          "sourceFile": "040.luau",
+          "bodySha256": "3e0f791e28704c55d3aa332f842a91e828feae4c5dd42ecafe9921e54d192fa6",
+          "factoryLine": 7750,
+          "executeLine": 7755
+        }
+      ]
+    },
+    {
+      "typeHash": "8855e9c5",
+      "commandNames": [
+        "ValenceSwapOperationCommand"
+      ],
+      "paths": [
+        "valenceSwap.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/DiegeticUpgradeCards.lua",
+          "sourceFile": "019.luau",
+          "bodySha256": "1bf4c70c049f3ebb46410e4f82951539393128a701b5a1df9b8d600d46a4c23c",
+          "factoryLine": 23585,
+          "executeLine": 23592
+        }
+      ]
+    },
+    {
+      "typeHash": "888040e4",
+      "commandNames": [
+        "ChangeInfestedFoundryNameCommand"
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Scripts/Events/NidusReleaseAlchemyChair.lua",
+          "sourceFile": "029.luau",
+          "bodySha256": "5fac5f8e5c9b26d15c8f9dda2ce7abb66179feec2d279ecaeb8a4b4d86d1e0af",
+          "factoryLine": 751,
+          "executeLine": 757
+        }
+      ]
+    },
+    {
+      "typeHash": "8b63c4ad",
+      "commandNames": [
+        "ApplyHelminthUpgradeCommand"
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typedCallerLeads": 2,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "sourceFile": "020.luau",
+          "bodySha256": "5968c73c9c908227b5a43b0c04eff39e3057ab32512dcb81aa5271d348891451",
+          "factoryLine": 8647,
+          "constructionLine": 8656,
+          "executeLine": 1514,
+          "review": "ResourceConversion passes the constructed command to its shared queue helper at line 1486. The helper transfers it from v20 to v19 before Execute."
+        },
+        {
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "sourceFile": "020.luau",
+          "bodySha256": "5968c73c9c908227b5a43b0c04eff39e3057ab32512dcb81aa5271d348891451",
+          "factoryLine": 24420,
+          "constructionLine": 24431,
+          "executeLine": 24434,
+          "review": "Reviewed constructor result and Execute receiver across argument preparation, callbacks and copies."
+        }
+      ]
+    },
+    {
+      "typeHash": "8f22796f",
+      "commandNames": [
+        "SendEmailItemCommand"
+      ],
+      "paths": [
+        "sendEmailItem.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Scripts/Events/NW3Investigation.lua",
+          "sourceFile": "007.luau",
+          "bodySha256": "72d080e9d559abeba89d62eb326cfaa41389bcbe4f98a8f3e3ed30c2d22047f4",
+          "factoryLine": 457,
+          "executeLine": 463
+        }
+      ]
+    },
+    {
+      "typeHash": "92d67dc9",
+      "commandNames": [
+        "RollEndlessXpRewardsCommand"
+      ],
+      "paths": [
+        "endlessXp.php"
+      ],
+      "typedCallerLeads": 2,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/DuviriEndlessSetup.lua",
+          "sourceFile": "044.luau",
+          "bodySha256": "c461c6f9e6ea02316993778d517753e902f6bedabedeaeb99d9440b966e8f551",
+          "factoryLine": 4530,
+          "executeLine": 4536
+        }
+      ]
+    },
+    {
+      "typeHash": "9636aac5",
+      "commandNames": [
+        "ResearchMushroomCommand"
+      ],
+      "paths": [
+        "researchMushroom.php"
+      ],
+      "typedCallerLeads": 2,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/ConquestStickerSelect.lua",
+          "sourceFile": "008.luau",
+          "bodySha256": "0f5bc9c8e0780c04e2a4ffb5c8dc026d872aac3723e05d9e2e9925bb81fbcfe3",
+          "factoryLine": 2493,
+          "executeLine": 2501
+        },
+        {
+          "path": "/Lotus/Interface/ConquestStickerSelect.lua",
+          "sourceFile": "008.luau",
+          "bodySha256": "0f5bc9c8e0780c04e2a4ffb5c8dc026d872aac3723e05d9e2e9925bb81fbcfe3",
+          "factoryLine": 2601,
+          "executeLine": 2607
+        }
+      ]
+    },
+    {
+      "typeHash": "96f1fe6b",
+      "commandNames": [
+        "DescentModeSetUpgradesCommand"
+      ],
+      "paths": [
+        "descentRewards.php"
+      ],
+      "typedCallerLeads": 3,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Types/Scripts/Tau/CoH/CoHUpgrades.lua",
+          "sourceFile": "034.luau",
+          "bodySha256": "5d4618fb8b315b3706a46eb01c1f0686ebb77867c86bc47a8e940cb1085556a1",
+          "factoryLine": 1457,
+          "constructionLine": 1469,
+          "executeLine": 1472,
+          "review": "Reviewed constructor result and Execute receiver across argument preparation, callbacks and copies."
+        },
+        {
+          "path": "/Lotus/Types/Scripts/Tau/CoH/CoHMission.lua",
+          "sourceFile": "038.luau",
+          "bodySha256": "22ea0dd490a2de6a9f2a6d8733944c20b36149b532efc33a09a0f01e52bf9547",
+          "factoryLine": 680,
+          "constructionLine": 691,
+          "executeLine": 692,
+          "review": "Reviewed constructor result and Execute receiver across argument preparation, callbacks and copies."
+        },
+        {
+          "path": "/Lotus/Types/Scripts/Tau/CoH/CohProtoframeDialogue.lua",
+          "sourceFile": "039.luau",
+          "bodySha256": "8da8131a6bed1e0c593bf35453d020876e811f2862f66636ad91ebc1fc4ddb99",
+          "factoryLine": 217,
+          "constructionLine": 230,
+          "executeLine": 233,
+          "review": "Reviewed constructor result and Execute receiver across argument preparation, callbacks and copies."
+        }
+      ]
+    },
+    {
+      "typeHash": "9ab413d9",
+      "commandNames": [
+        "SellCommand"
+      ],
+      "paths": [
+        "sell.php"
+      ],
+      "typedCallerLeads": 5,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/CardUtilitiesRedux.lua",
+          "sourceFile": "000.luau",
+          "bodySha256": "57dd2a93e6a054426912a8dbce16bdc5d8ef14629022d2a44f1688bb9155fac7",
+          "factoryLine": 8602,
+          "executeLine": 8608
+        },
+        {
+          "path": "/Lotus/Interface/DiegeticArtifactCards.lua",
+          "sourceFile": "012.luau",
+          "bodySha256": "99c51b1375bf7e7cadf3d59c93d029131bfcbb10977892b0284ac2eea6ef43b9",
+          "factoryLine": 14188,
+          "executeLine": 14194
+        },
+        {
+          "path": "/Lotus/Interface/InventoryTest.lua",
+          "sourceFile": "018.luau",
+          "bodySha256": "c77354abdb8f417a10f0868a4b5f3d2acf1c7c9b2ee7a4cc69e57707d520aad6",
+          "factoryLine": 14856,
+          "executeLine": 14862
+        },
+        {
+          "path": "/Lotus/Interface/RailjackCrewMgr.lua",
+          "sourceFile": "022.luau",
+          "bodySha256": "f10f11952652c6412872b351f13cb8ff5bb18934f3e1f6e5a4855ca3d7acc447",
+          "factoryLine": 2703,
+          "executeLine": 2708
+        },
+        {
+          "path": "/Lotus/Interface/RailjackLoadOut.lua",
+          "sourceFile": "027.luau",
+          "bodySha256": "a22058e77593a03311d81997d04cf8c8a637119fe7203ec331b2b740ecdbc9a6",
+          "factoryLine": 8607,
+          "executeLine": 8613
+        }
+      ]
+    },
+    {
+      "typeHash": "a2e2ba18",
+      "commandNames": [
+        "SetTailorShopCustomizationsCommand"
+      ],
+      "paths": [
+        "setShipCustomizations.php"
+      ],
+      "typedCallerLeads": 2,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Scripts/1999/TailorShop.lua",
+          "sourceFile": "026.luau",
+          "bodySha256": "745f667c9585c8068c75db4f805ec7bf0c1f17f7c8176438b111cfa468a2c47c",
+          "factoryLine": 1527,
+          "executeLine": 1532
+        }
+      ]
+    },
+    {
+      "typeHash": "a621d4bf",
+      "commandNames": [
+        "HarvestPlantCommand"
+      ],
+      "paths": [
+        "gardening.php"
+      ],
+      "typedCallerLeads": 0,
+      "receiverTraces": []
+    },
+    {
+      "typeHash": "a8ba4668",
+      "commandNames": [
+        "OperatorCustomizationSlotCommand"
+      ],
+      "paths": [
+        "upgradeOperator.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/ThemedTennoCustomization.lua",
+          "sourceFile": "028.luau",
+          "bodySha256": "5df2e4ac47017623c48b69c2c314e05e62eb9473e875d54dbca905b8e4e61ef4",
+          "factoryLine": 12572,
+          "executeLine": 12577
+        }
+      ]
+    },
+    {
+      "typeHash": "b11d7703",
+      "commandNames": [
+        "ClaimEndlessXpRewardsCommand"
+      ],
+      "paths": [
+        "endlessXp.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/DuviriEndlessSetup.lua",
+          "sourceFile": "044.luau",
+          "bodySha256": "c461c6f9e6ea02316993778d517753e902f6bedabedeaeb99d9440b966e8f551",
+          "factoryLine": 1320,
+          "constructionLine": 1333,
+          "executeLine": 1336,
+          "review": "Reviewed constructor result and Execute receiver across argument preparation, callbacks and copies."
+        }
+      ]
+    },
+    {
+      "typeHash": "b2e8b365",
+      "commandNames": [
+        "DeployAsyncMissionAssistCommand"
+      ],
+      "paths": [
+        "asyncMissionAssist.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Scripts/Quests/TauPrequel/SomaticBearer.lua",
+          "sourceFile": "035.luau",
+          "bodySha256": "37897dbca2b69e0ce897ec158027aa9ce319c0af674d5d596837ed69e4d34f74",
+          "factoryLine": 859,
+          "executeLine": 865
+        }
+      ]
+    },
+    {
+      "typeHash": "c8e485fa",
+      "commandNames": [
+        "DescentModeResetRewardsCommand"
+      ],
+      "paths": [
+        "descentRewards.php"
+      ],
+      "typedCallerLeads": 2,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/TauHellTower.lua",
+          "sourceFile": "005.luau",
+          "bodySha256": "4034b90fd0dad3b45cb687645bf0282a834194ee2cfdcb47abe5d64c163173cc",
+          "factoryLine": 3006,
+          "executeLine": 3012
+        },
+        {
+          "path": "/Lotus/Interface/TauHellTower.lua",
+          "sourceFile": "005.luau",
+          "bodySha256": "4034b90fd0dad3b45cb687645bf0282a834194ee2cfdcb47abe5d64c163173cc",
+          "factoryLine": 5086,
+          "executeLine": 5090
+        },
+        {
+          "path": "/Lotus/Interface/TauHellTower.lua",
+          "sourceFile": "005.luau",
+          "bodySha256": "4034b90fd0dad3b45cb687645bf0282a834194ee2cfdcb47abe5d64c163173cc",
+          "factoryLine": 5164,
+          "executeLine": 5168
+        }
+      ]
+    },
+    {
+      "typeHash": "cafdca12",
+      "commandNames": [
+        "SetSupportedSyndicateCommand"
+      ],
+      "paths": [
+        "setSupportedSyndicate.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/ThemedSyndicates.lua",
+          "sourceFile": "013.luau",
+          "bodySha256": "368ffe91e68ba96056f082d2cb15f0a4fb0e66ea7d9e95480f9cf3910affd7c2",
+          "factoryLine": 9148,
+          "executeLine": 9154
+        }
+      ]
+    },
+    {
+      "typeHash": "d189c8c1",
+      "commandNames": [
+        "JunctionChallengeRewardCommand"
+      ],
+      "paths": [
+        "claimJunctionChallengeReward.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/ThemedJunctionMenu.lua",
+          "sourceFile": "004.luau",
+          "bodySha256": "6aea0d8f68a036b8accf313ae1a12e17bb9a67d7a18222a7755bcc1b3a2be509",
+          "factoryLine": 224,
+          "executeLine": 230
+        }
+      ]
+    },
+    {
+      "typeHash": "d492031b",
+      "commandNames": [
+        "IceBladeAttemptChallengeCommand"
+      ],
+      "paths": [
+        "iceBladeChallenge.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Types/Gameplay/Events/KuvaIceBlade/NarinBlessing.lua",
+          "sourceFile": "010.luau",
+          "bodySha256": "d41922a5428aa48bdc7fad62b128b47abbc38478f46dda12f01d5b10b8bbad2a",
+          "factoryLine": 917,
+          "executeLine": 922
+        }
+      ]
+    },
+    {
+      "typeHash": "d6d8f2c9",
+      "commandNames": [
+        "UnlockAbilityOverrideCommand"
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "sourceFile": "020.luau",
+          "bodySha256": "5968c73c9c908227b5a43b0c04eff39e3057ab32512dcb81aa5271d348891451",
+          "factoryLine": 3497,
+          "constructionLine": 3505,
+          "executeLine": 1514,
+          "review": "ResourceConversion passes the constructed command to its shared queue helper at line 1486. The helper transfers it from v20 to v19 before Execute."
+        }
+      ]
+    },
+    {
+      "typeHash": "dafb5186",
+      "commandNames": [
+        "NemesisWeaponFusionOperationCommand"
+      ],
+      "paths": [
+        "nemesis.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/DiegeticUpgradeCards.lua",
+          "sourceFile": "019.luau",
+          "bodySha256": "1bf4c70c049f3ebb46410e4f82951539393128a701b5a1df9b8d600d46a4c23c",
+          "factoryLine": 25122,
+          "executeLine": 25127
+        }
+      ]
+    },
+    {
+      "typeHash": "e83b1eda",
+      "commandNames": [
+        "UploadHelminthUpgradeOfferingsCommand"
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typedCallerLeads": 2,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "sourceFile": "020.luau",
+          "bodySha256": "5968c73c9c908227b5a43b0c04eff39e3057ab32512dcb81aa5271d348891451",
+          "factoryLine": 10852,
+          "executeLine": 10858
+        },
+        {
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "sourceFile": "020.luau",
+          "bodySha256": "5968c73c9c908227b5a43b0c04eff39e3057ab32512dcb81aa5271d348891451",
+          "factoryLine": 11128,
+          "executeLine": 11134
+        }
+      ]
+    },
+    {
+      "typeHash": "ec8684b9",
+      "commandNames": [
+        "SetBootLocationCommand"
+      ],
+      "paths": [
+        "setBootLocation.php"
+      ],
+      "typedCallerLeads": 3,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/MapRedux.lua",
+          "sourceFile": "014.luau",
+          "bodySha256": "effcfeb787b73a5f001b013b01998968a41545b4b11bf89343d7f5eb8e0828f3",
+          "factoryLine": 21739,
+          "constructionLine": 21821,
+          "executeLine": 21822,
+          "review": "Reviewed constructor result and Execute receiver across argument preparation, callbacks and copies."
+        },
+        {
+          "path": "/Lotus/Interface/1999/RetroMap.lua",
+          "sourceFile": "017.luau",
+          "bodySha256": "49530e03a997c86c2c1077125227aa19dd3ddf46225b225f8942a7095aa17a41",
+          "factoryLine": 1790,
+          "constructionLine": 1861,
+          "executeLine": 1862,
+          "review": "Reviewed constructor result and Execute receiver across argument preparation, callbacks and copies."
+        },
+        {
+          "path": "/Lotus/Scripts/Quests/ZarimanQuest/ZarimanQuest.lua",
+          "sourceFile": "043.luau",
+          "bodySha256": "8eaa0b6b1cbdd031140d2a859045b161fe3565c17e13c7785d9e004e7fa5e10b",
+          "factoryLine": 559,
+          "constructionLine": 598,
+          "executeLine": 601,
+          "review": "Reviewed constructor result and Execute receiver across argument preparation, callbacks and copies."
+        }
+      ]
+    },
+    {
+      "typeHash": "f2e45e03",
+      "commandNames": [
+        "RushAbilityOverrideUnlockCommand"
+      ],
+      "paths": [
+        "infestedFoundry.php"
+      ],
+      "typedCallerLeads": 1,
+      "receiverTraces": [
+        {
+          "path": "/Lotus/Interface/ResourceConversion.lua",
+          "sourceFile": "020.luau",
+          "bodySha256": "5968c73c9c908227b5a43b0c04eff39e3057ab32512dcb81aa5271d348891451",
+          "factoryLine": 4087,
+          "constructionLine": 4089,
+          "executeLine": 1514,
+          "review": "ResourceConversion passes the constructed command to its shared queue helper at line 1486. The helper transfers it from v20 to v19 before Execute."
+        }
+      ]
+    }
+  ],
+  "receiverChains": 71.0
+}

@@ -14,6 +14,7 @@ public sealed class ScanOptions
     public string? OodlePath { get; init; }
     public string? PublicExportPath { get; init; }
     public string? ReferenceGameDirectory { get; init; }
+    public string? ReferenceReview { get; init; }
     public string? VendorExporterPath { get; init; }
     public string? VendorBin2JsonPath { get; init; }
 }
@@ -145,6 +146,7 @@ public static class UpdaterWorkflow
         UpdaterFiles.WriteJson(Path.Combine(runDir, "item-registry-audit.json"), itemRegistry.Audit);
         File.WriteAllText(Path.Combine(runDir, "CHANGE_REPORT.md"), BuildMarkdown(snapshot, changes), new UTF8Encoding(false));
 
+        PrelaunchReview.Write(decoded, Path.GetDirectoryName(cacheDir)!, serverDir, runDir, packagesHash, options.ReferenceReview);
         var manifest = new RunManifest
         {
             RunDirectory = runDir,

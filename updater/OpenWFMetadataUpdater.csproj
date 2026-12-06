@@ -7,10 +7,19 @@
     <AssemblyName>openwf-metadata-updater</AssemblyName>
     <RootNamespace>OpenWFMetadataUpdater</RootNamespace>
     <InvariantGlobalization>true</InvariantGlobalization>
+    <NativeEndpointDirectory>$(MSBuildProjectDirectory)/native-endpoints</NativeEndpointDirectory>
+    <NativeEndpointBinary>$(NativeEndpointDirectory)/target/release/openwf-native-endpoints.exe</NativeEndpointBinary>
+    <CargoExecutable Condition="'$(CargoExecutable)' == '' and Exists('$(CARGO_HOME)/bin/cargo.exe')">$(CARGO_HOME)/bin/cargo.exe</CargoExecutable>
+    <CargoExecutable Condition="'$(CargoExecutable)' == '' and Exists('$(USERPROFILE)/.cargo/bin/cargo.exe')">$(USERPROFILE)/.cargo/bin/cargo.exe</CargoExecutable>
+    <CargoExecutable Condition="'$(CargoExecutable)' == ''">cargo</CargoExecutable>
   </PropertyGroup>
   <ItemGroup>
+    <None Include="$(NativeEndpointBinary)" Link="openwf-native-endpoints.exe" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <ProjectReference Include="..\editor\Core\Core.csproj" />
     <None Include="..\editor\lib\oo2core_9.dll" Link="oo2core_9.dll"
           CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\editor\lib\oo2core_9.dll')" />
   </ItemGroup>
+  <Target Name="BuildNativeEndpointScanner" BeforeTargets="PrepareForBuild">
+    <Exec Command="&quot;$(CargoExecutable)&quot; build --release --locked --manifest-path &quot;$(NativeEndpointDirectory)/Cargo.toml&quot; --target-dir &quot;$(NativeEndpointDirectory)/target&quot;" />
+  </Target>
 </Project>
