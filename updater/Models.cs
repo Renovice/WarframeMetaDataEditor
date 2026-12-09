@@ -367,6 +367,8 @@ public sealed class ChallengeMetadataSnapshot
     public ChallengeManifest SilentManifest { get; set; } = new();
     public SortedDictionary<string, GeneratedChallenge> GeneratedChallenges { get; set; } = new(StringComparer.Ordinal);
     public SortedDictionary<string, GeneratedNightwaveSyndicate> GeneratedNightwaveSyndicates { get; set; } = new(StringComparer.Ordinal);
+    public SortedSet<string> KnownQuestPaths { get; set; } = new(StringComparer.Ordinal);
+    public SortedDictionary<string, QuestDelivery> ReviewedQuestUnlocks { get; set; } = new(StringComparer.Ordinal);
     public SortedDictionary<string, GeneratedVendor> GeneratedVendors { get; set; } = new(StringComparer.Ordinal);
     public SortedDictionary<string, GeneratedSyndicateFavours> GeneratedSyndicateFavours { get; set; } = new(StringComparer.Ordinal);
     public GeneratedDojoRecipes GeneratedDojoRecipes { get; set; } = new();
@@ -393,6 +395,7 @@ public sealed class ChangeReport
     public ChangeSet PrimaryManifest { get; set; } = new();
     public ChangeSet SilentManifest { get; set; } = new();
     public ChangeSet NightwaveSyndicates { get; set; } = new();
+    public ChangeSet ReviewedQuestUnlocks { get; set; } = new();
     public ChangeSet GeneratedVendors { get; set; } = new();
     public ChangeSet GeneratedSyndicateFavours { get; set; } = new();
     public ChangeSet GeneratedDojoRecipes { get; set; } = new();
@@ -408,6 +411,7 @@ public sealed class RunManifest
     public int SchemaVersion { get; set; } = 1;
     public string RunDirectory { get; set; } = "";
     public string CandidatePath { get; set; } = "";
+    public string? ReviewedTargetSha256 { get; set; }
     public string CandidateSha256 { get; set; } = "";
     public string ServerDirectory { get; set; } = "";
     public string TargetPath { get; set; } = "";

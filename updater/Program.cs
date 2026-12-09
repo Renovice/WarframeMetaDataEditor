@@ -42,6 +42,8 @@ static class ProgramMain
                             PublicExportPath = parsed.Value("public-export"),
                             ReferenceGameDirectory = parsed.Value("reference-game"),
                             ReferenceReview = parsed.Value("reference-review"),
+                            QuestApproval = parsed.Value("quest-approval"),
+                            KeepVendors = parsed.Value("keep-vendors"),
                             VendorExporterPath = vendorExporter,
                             VendorBin2JsonPath = vendorBin2Json
                         });
@@ -116,7 +118,7 @@ OpenWF Metadata Updater — safe, preview-first game metadata synchronizer
 Commands:
   scan [--game <Warframe>] [--server <SpaceNinjaServer>] [--build-label <label>]
        [--oodle <oo2core_9.dll>] [--public-export <ExportChallenges.json>]
-       [--reference-game <older-Warframe>] [--reference-review <previous-prelaunch-review.json>] [--runs <output-folder>]
+       [--reference-game <older-Warframe>] [--reference-review <previous-prelaunch-review.json>] [--quest-approval <reviewed-rules.json>] [--keep-vendors <paths.json>] [--runs <output-folder>]
        [--vendor-exporter <Warframe-Exporter-CLI_Windows.exe>]
        [--vendor-bin2json <bin2json.exe>]
 

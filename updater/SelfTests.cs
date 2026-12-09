@@ -359,6 +359,32 @@ public static class SelfTests
             Equal(0, issues.Count(x => x.Severity == ValidationSeverity.Error));
         }, ref passed);
 
+        Test("new quests get catch-up while existing quests and scripted gates keep their delivery", () =>
+        {
+            var decoded = new MetadataPatchEditor.Core.PackagesBinDecoder.DecodeResult();
+            const string root = "/Lotus/Types/Keys/";
+            const string fields = "PrereqQuest=" + root + "OldKeyChain\nChainStages={}\n";
+            decoded.Types[root + "OldKeyChain"] = new(root + "OldKeyChain", "", "ChainStages={}");
+            decoded.Types[root + "ExistingKeyChain"] = new(root + "ExistingKeyChain", "", fields);
+            decoded.Types[root + "NewKeyChain"] = new(root + "NewKeyChain", "", fields);
+            decoded.Types[root + "ScriptKeyChain"] = new(root + "ScriptKeyChain", "", fields + "PrereqScript={}");
+            var known = new SortedSet<string>(StringComparer.Ordinal) { root + "OldKeyChain", root + "ExistingKeyChain" };
+            var active = new SortedDictionary<string, QuestDelivery>(StringComparer.Ordinal);
+            var run = Directory.CreateTempSubdirectory("openwf-new-quests-");
+            try
+            {
+                var rules = QuestDelivery.Review(decoded, active, null, run.FullName, known);
+                Equal(root + "NewKeyChain", rules.Keys.Single());
+                Equal(0, active.Count);
+                Equal(4, known.Count);
+                Equal(1, QuestDelivery.Review(decoded, rules, null, run.FullName, known).Count);
+                var cleared = Path.Combine(run.FullName, "clear.json");
+                File.WriteAllText(cleared, "{}");
+                var removed = QuestDelivery.Review(decoded, rules, cleared, run.FullName, known);
+                Equal(0, QuestDelivery.Review(decoded, removed, null, run.FullName, known).Count);
+            }
+            finally { run.Delete(true); }
+        }, ref passed);
         Test("endpoint preview distinguishes missing evidence from unchanged and new commands", () =>
         {
             var temp = Directory.CreateTempSubdirectory("openwf-endpoint-diff-");
@@ -403,7 +429,7 @@ public static class SelfTests
             }
             finally { temp.Delete(true); }
         }, ref passed);
-        Console.WriteLine($"[self-test] PASS {passed}/13");
+        Console.WriteLine($"[self-test] PASS {passed}/14");
     }
 
     static ChallengeMetadataSnapshot Snapshot(string id, params (string Key, string Reward)[] values)

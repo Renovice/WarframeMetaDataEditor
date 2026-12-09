@@ -13,8 +13,10 @@ public sealed class ScanOptions
     public string? BuildLabel { get; init; }
     public string? OodlePath { get; init; }
     public string? PublicExportPath { get; init; }
-    public string? ReferenceGameDirectory { get; init; }
+    public string? KeepVendors { get; init; }
+    public string? QuestApproval { get; init; }
     public string? ReferenceReview { get; init; }
+    public string? ReferenceGameDirectory { get; init; }
     public string? VendorExporterPath { get; init; }
     public string? VendorBin2JsonPath { get; init; }
 }
@@ -64,6 +66,7 @@ public static class UpdaterWorkflow
             decoded, primary, silent, generated, coverage, publicExportWasRequested: publicExportPath != null);
         var generatedNightwave = NightwaveModule.Extract(decoded, validation.Issues);
         SortedDictionary<string, GeneratedVendor> generatedVendors;
+        var vendorDirectBundles = new SortedDictionary<string, GeneratedBundle>(StringComparer.Ordinal);
         var generatedSyndicateFavours = new SortedDictionary<string, GeneratedSyndicateFavours>(StringComparer.Ordinal);
         var generatedDojoRecipes = new GeneratedDojoRecipes();
         if (!string.IsNullOrWhiteSpace(options.VendorExporterPath) && File.Exists(options.VendorExporterPath) &&
@@ -75,7 +78,7 @@ public static class UpdaterWorkflow
                 options.VendorExporterPath,
                 options.VendorBin2JsonPath);
             generatedVendors = VendorManifestModule.ExtractCurrentVendors(
-                datafileSnapshot, generatedNightwave.Values, validation.Issues);
+                datafileSnapshot, generatedNightwave.Values, validation.Issues, decoded, vendorDirectBundles);
             generatedSyndicateFavours = CurrentSyndicateModule.Extract(
                 decoded, datafileSnapshot, validation.Issues);
             generatedDojoRecipes = CurrentDojoRecipeModule.Extract(
@@ -89,6 +92,8 @@ public static class UpdaterWorkflow
         }
         var generatedCosmetics = CosmeticModule.Extract(decoded, validation.Issues);
         var generatedBundles = NightwaveModule.ExtractReferencedBundles(decoded, generatedNightwave.Values, validation.Issues);
+        foreach (var (bundlePath, bundle) in vendorDirectBundles)
+            generatedBundles.TryAdd(bundlePath, bundle);
         CosmeticBundleModule.AddCosmeticBundles(decoded, generatedCosmetics, generatedBundles, validation.Issues);
         var itemRegistry = ItemRegistryModule.Extract(
             decoded, publicExportPath, generatedCosmetics, validation.Issues);
@@ -128,12 +133,35 @@ public static class UpdaterWorkflow
         };
 
         string activePath = Path.Combine(serverDir, RelativeTargetPath.Replace('/', Path.DirectorySeparatorChar));
+        string? reviewedTargetHash = File.Exists(activePath) ? UpdaterFiles.Sha256File(activePath) : null;
         ChallengeMetadataSnapshot? previous = TryReadSnapshot(activePath);
+        if (reviewedTargetHash != null && previous == null)
+            throw new InvalidDataException("Active metadata could not be read; quest history is unavailable.");
+        snapshot.KnownQuestPaths = QuestDelivery.LoadBaseline();
+        if (previous != null) snapshot.KnownQuestPaths.UnionWith(previous.KnownQuestPaths);
+        snapshot.ReviewedQuestUnlocks = QuestDelivery.Review(decoded, previous?.ReviewedQuestUnlocks,
+            options.QuestApproval, runDir, snapshot.KnownQuestPaths);
+        var vendorDiff = Compare(snapshot, previous).GeneratedVendors;
+        var keep = options.KeepVendors == null ? [] : UpdaterFiles.ReadJson<string[]>(options.KeepVendors);
+        var vendorRows = vendorDiff.Added.Concat(vendorDiff.Changed).Concat(vendorDiff.Removed)
+            .Select(path => new { path, active = previous?.GeneratedVendors.GetValueOrDefault(path),
+                extracted = snapshot.GeneratedVendors.GetValueOrDefault(path), keepActive = keep.Contains(path) }).ToArray();
+        UpdaterFiles.WriteJson(Path.Combine(runDir, "vendor-review.json"), vendorRows);
+        foreach (var path in keep)
+        {
+            if (previous == null || !previous.GeneratedVendors.TryGetValue(path, out var activeVendor))
+                throw new InvalidDataException($"No active vendor to retain for {path}");
+            if (snapshot.GeneratedNightwaveSyndicates.Values.Any(x => x.VendorManifest == path) &&
+                !JsonSerializer.Serialize(activeVendor, UpdaterFiles.Json).Equals(
+                    JsonSerializer.Serialize(snapshot.GeneratedVendors.GetValueOrDefault(path), UpdaterFiles.Json), StringComparison.Ordinal))
+                throw new InvalidDataException($"Season-linked vendor {path} must be reviewed together with Nightwave");
+            snapshot.GeneratedVendors[path] = activeVendor;
+        }
         var changes = Compare(snapshot, previous);
         changes.RequiresReview = validation.ErrorCount != 0 || validation.WarningCount != 0 ||
             HasChanges(changes.GeneratedChallenges) || HasChanges(changes.PrimaryManifest) ||
             HasChanges(changes.SilentManifest) || HasChanges(changes.NightwaveSyndicates) ||
-            HasChanges(changes.GeneratedVendors) || HasChanges(changes.GeneratedSyndicateFavours) ||
+            HasChanges(changes.ReviewedQuestUnlocks) || HasChanges(changes.GeneratedVendors) || HasChanges(changes.GeneratedSyndicateFavours) ||
             HasChanges(changes.GeneratedDojoRecipes) || HasChanges(changes.GeneratedBundles) ||
             HasChanges(changes.GeneratedCosmetics) || HasChanges(changes.GeneratedItems) ||
             HasChanges(changes.ItemRegistrySummary);
@@ -154,6 +182,7 @@ public static class UpdaterWorkflow
             CandidateSha256 = UpdaterFiles.Sha256File(candidatePath),
             ServerDirectory = serverDir,
             TargetPath = activePath,
+            ReviewedTargetSha256 = reviewedTargetHash,
             CreatedAtUtc = DateTime.UtcNow
         };
         UpdaterFiles.WriteJson(Path.Combine(runDir, "run-manifest.json"), manifest);
@@ -207,6 +236,8 @@ public static class UpdaterWorkflow
         string backupDir = Path.Combine(runDir, "backup");
         Directory.CreateDirectory(backupDir);
         string backupPath = Path.Combine(backupDir, "challenge-metadata.previous.json");
+        if (run.ReviewedTargetSha256 != null && UpdaterFiles.Sha256File(target) != run.ReviewedTargetSha256)
+            throw new InvalidOperationException("Active metadata changed since review. Scan again before applying.");
         File.Copy(target, backupPath, overwrite: false);
         string previousHash = UpdaterFiles.Sha256File(backupPath);
 
@@ -274,6 +305,9 @@ public static class UpdaterWorkflow
                 x => x.Key, x => JsonSerializer.Serialize(x.Value, UpdaterFiles.Json), StringComparer.Ordinal),
             previous?.GeneratedNightwaveSyndicates.ToDictionary(
                 x => x.Key, x => JsonSerializer.Serialize(x.Value, UpdaterFiles.Json), StringComparer.Ordinal));
+        report.ReviewedQuestUnlocks = CompareMaps(
+            current.ReviewedQuestUnlocks.ToDictionary(x => x.Key, x => JsonSerializer.Serialize(x.Value)),
+            previous?.ReviewedQuestUnlocks.ToDictionary(x => x.Key, x => JsonSerializer.Serialize(x.Value)));
         report.GeneratedVendors = CompareMaps(
             current.GeneratedVendors.ToDictionary(
                 x => x.Key, x => JsonSerializer.Serialize(x.Value, UpdaterFiles.Json), StringComparer.Ordinal),
@@ -410,6 +444,7 @@ public static class UpdaterWorkflow
         AppendChanges(sb, "Primary manifest", changes.PrimaryManifest);
         AppendChanges(sb, "Silent manifest", changes.SilentManifest);
         AppendChanges(sb, "Nightwave syndicate", changes.NightwaveSyndicates);
+        AppendChanges(sb, "Reviewed direct quest delivery", changes.ReviewedQuestUnlocks);
         AppendChanges(sb, "Generated vendor manifest", changes.GeneratedVendors);
         AppendChanges(sb, "Generated syndicate favour set", changes.GeneratedSyndicateFavours);
         AppendChanges(sb, "Generated Dojo recipe", changes.GeneratedDojoRecipes);

@@ -1,5 +1,6 @@
 using System.Diagnostics;
 using System.Text.Json;
+using MetadataPatchEditor.Core;
 
 namespace OpenWFMetadataUpdater;
 
@@ -14,7 +15,9 @@ public static class VendorManifestModule
     public static SortedDictionary<string, GeneratedVendor> ExtractCurrentVendors(
         string datafileSnapshotDirectory,
         IEnumerable<GeneratedNightwaveSyndicate> syndicates,
-        List<ValidationIssue> issues)
+        List<ValidationIssue> issues,
+        PackagesBinDecoder.DecodeResult? decoded = null,
+        SortedDictionary<string, GeneratedBundle>? directPackageBundles = null)
     {
         string manifestPath = Path.Combine(datafileSnapshotDirectory, "datafile-manifest.json");
         CurrentDatafileManifest manifest = UpdaterFiles.ReadJson<CurrentDatafileManifest>(manifestPath);
@@ -31,12 +34,56 @@ public static class VendorManifestModule
                 datafileSnapshotDirectory,
                 record.JsonRelativePath.Replace('/', Path.DirectorySeparatorChar));
             GeneratedVendor vendor = ParseJson(File.ReadAllText(jsonPath), record.RawSha256);
+            if (vendor.Items.Count == 0 &&
+                record.InternalPath.EndsWith("DummyManifest", StringComparison.Ordinal))
+            {
+                issues.Add(Issue(ValidationSeverity.Info, "VENDOR_EMPTY_DUMMY_SKIPPED",
+                    "Skipped empty placeholder DummyManifest vendor datafile.", record.InternalPath));
+                continue;
+            }
+            var pendingBundles = new Dictionary<string, GeneratedBundle>(StringComparer.Ordinal);
+            foreach (GeneratedVendorOffer offer in vendor.Items)
+            {
+                if (offer.NumRandomItemPrices is { } randomCount && offer.ItemPrices is { Count: > 0 })
+                {
+                    bool hasBin = vendor.RandomItemPricesPerBin != null &&
+                        offer.Bin >= 0 &&
+                        offer.Bin < vendor.RandomItemPricesPerBin.Count &&
+                        vendor.RandomItemPricesPerBin[offer.Bin].Count >= randomCount;
+                    if (!hasBin)
+                    {
+                        offer.NumRandomItemPrices = null;
+                        issues.Add(Issue(ValidationSeverity.Info, "VENDOR_UNUSED_RANDOM_PRICE_CLEARED",
+                            $"Cleared unfillable NumRandomCurrencies={randomCount} because the offer declares explicit ItemPrices and its bin has no matching random currency pool.",
+                            offer.StoreItem));
+                    }
+                }
+                if (decoded != null &&
+                    !offer.StoreItem.StartsWith("/Lotus/StoreItems/", StringComparison.Ordinal) &&
+                    !offer.StoreItem.StartsWith("/Lotus/Types/StoreItems/", StringComparison.Ordinal) &&
+                    TryExtractDirectPackageBundle(decoded, offer.StoreItem, out GeneratedBundle? bundle))
+                {
+                    pendingBundles[offer.StoreItem] = bundle!;
+                }
+            }
             int errorsBefore = issues.Count(x => x.Severity == ValidationSeverity.Error);
-            ValidateCurrent(record.InternalPath, vendor, issues);
+            ValidateCurrent(record.InternalPath, vendor, issues, pendingBundles.Keys);
             if (nightwaveByVendor.TryGetValue(record.InternalPath, out GeneratedNightwaveSyndicate? syndicate))
                 ValidateNightwave(syndicate, vendor, issues);
             if (issues.Count(x => x.Severity == ValidationSeverity.Error) != errorsBefore) continue;
 
+            if (directPackageBundles != null)
+            {
+                foreach (var (bundlePath, bundle) in pendingBundles)
+                {
+                    if (directPackageBundles.TryAdd(bundlePath, bundle))
+                    {
+                        issues.Add(Issue(ValidationSeverity.Info, "VENDOR_DIRECT_PACKAGE_BUNDLE_EXTRACTED",
+                            $"Extracted direct vendor PackageStoreItem with {bundle.Components.Count} component(s).",
+                            bundlePath));
+                    }
+                }
+            }
             result[record.InternalPath] = vendor;
             if (syndicate != null) syndicate.VendorPayloadAvailable = true;
         }
@@ -202,8 +249,12 @@ public static class VendorManifestModule
     public static void ValidateCurrent(
         string vendorPath,
         GeneratedVendor vendor,
-        List<ValidationIssue> issues)
+        List<ValidationIssue> issues,
+        IEnumerable<string>? admittedDirectPackages = null)
     {
+        HashSet<string>? directPackages = admittedDirectPackages == null
+            ? null
+            : new HashSet<string>(admittedDirectPackages, StringComparer.Ordinal);
         void Error(bool condition, string code, string message, string? path = null)
         {
             if (!condition) issues.Add(Issue(ValidationSeverity.Error, code, message, path ?? vendorPath));
@@ -221,7 +272,8 @@ public static class VendorManifestModule
         foreach (GeneratedVendorOffer offer in vendor.Items)
         {
             Error(offer.StoreItem.StartsWith("/Lotus/StoreItems/", StringComparison.Ordinal) ||
-                  offer.StoreItem.StartsWith("/Lotus/Types/StoreItems/", StringComparison.Ordinal),
+                  offer.StoreItem.StartsWith("/Lotus/Types/StoreItems/", StringComparison.Ordinal) ||
+                  (directPackages != null && directPackages.Contains(offer.StoreItem)),
                 "VENDOR_STOREITEM_INVALID", "Vendor offer is not a StoreItem path.", offer.StoreItem);
             Error(offer.Quantity > 0, "VENDOR_QUANTITY_INVALID",
                 "Vendor offer quantity is not positive.", offer.StoreItem);
@@ -310,6 +362,63 @@ public static class VendorManifestModule
                     $"Bin {bin} requests {quotas[bin]} rotating offers but only {available} are available.");
             }
         }
+    }
+
+    static bool TryExtractDirectPackageBundle(
+        PackagesBinDecoder.DecodeResult decoded,
+        string path,
+        out GeneratedBundle? bundle)
+    {
+        bundle = null;
+        if (!path.StartsWith("/Lotus/Types/", StringComparison.Ordinal)) return false;
+        if (!decoded.Types.TryGetValue(path, out var entry) || string.IsNullOrWhiteSpace(entry.OwnText))
+            return false;
+
+        bool inheritsPackageStoreItem = false;
+        string? cursor = entry.Parent;
+        int guard = 0;
+        while (!string.IsNullOrWhiteSpace(cursor) && guard++ < 32)
+        {
+            if (cursor == "/Lotus/Types/Game/StoreItemSpecializations/PackageStoreItem")
+            {
+                inheritsPackageStoreItem = true;
+                break;
+            }
+            if (!decoded.Types.TryGetValue(cursor, out var parentEntry)) break;
+            cursor = parentEntry.Parent;
+        }
+        if (!inheritsPackageStoreItem) return false;
+
+        var fields = DeMetadataSyntax.Fields(entry.OwnText);
+        if (!fields.TryGetValue("PackageComponents", out string? block)) return false;
+        var components = new List<GeneratedBundleComponent>();
+        foreach (string raw in DeMetadataSyntax.List(block).Where(x => x.StartsWith('{')))
+        {
+            var component = DeMetadataSyntax.Fields(raw);
+            string? typeName = DeMetadataSyntax.Scalar(component, "TypeName");
+            int quantity = DeMetadataSyntax.Integer(component, "PurchaseQuantity") ?? 1;
+            if (string.IsNullOrWhiteSpace(typeName) || quantity <= 0 ||
+                (!typeName.StartsWith("/Lotus/StoreItems/", StringComparison.Ordinal) &&
+                 !typeName.StartsWith("/Lotus/Types/StoreItems/Packages/", StringComparison.Ordinal)))
+            {
+                return false;
+            }
+            components.Add(new GeneratedBundleComponent
+            {
+                TypeName = typeName,
+                PurchaseQuantity = quantity
+            });
+        }
+        if (components.Count == 0) return false;
+
+        bundle = new GeneratedBundle
+        {
+            Name = DeMetadataSyntax.Scalar(fields, "LocalizeTag") ?? "",
+            Description = DeMetadataSyntax.Scalar(fields, "LocalizeDescTag") ?? "",
+            Icon = DeMetadataSyntax.Scalar(fields, "Icon") ?? "",
+            Components = components
+        };
+        return true;
     }
 
     static List<GeneratedVendorItemPrice>? ReadItemPrices(JsonElement root, string name)

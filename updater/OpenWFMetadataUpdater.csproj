@@ -15,6 +15,7 @@
   </PropertyGroup>
   <ItemGroup>
     <None Include="$(NativeEndpointBinary)" Link="openwf-native-endpoints.exe" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <EmbeddedResource Include="quest-baseline-u44.json" LogicalName="quest-baseline-u44.json" />
     <ProjectReference Include="..\editor\Core\Core.csproj" />
     <None Include="..\editor\lib\oo2core_9.dll" Link="oo2core_9.dll"
           CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\editor\lib\oo2core_9.dll')" />
