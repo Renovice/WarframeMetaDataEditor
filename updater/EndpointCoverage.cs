@@ -75,13 +75,18 @@ public static class EndpointCoverage
         var request = new Regex(@"\[(?:http|warn)\]\s+(?:unknown endpoint )?(GET|POST|PUT|DELETE|PATCH|HEAD|OPTIONS) (/(?:api|stats)/[A-Za-z0-9_./-]+)(?=[?\s]|$)");
         if (Directory.Exists(logs))
             foreach (string file in Directory.EnumerateFiles(logs, "debug.log*"))
-                foreach (string line in File.ReadLines(file))
+            {
+                using var fs = new FileStream(file, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete);
+                using var sr = new StreamReader(fs);
+                string? line;
+                while ((line = sr.ReadLine()) != null)
                 {
                     var m = request.Match(line);
                     if (!m.Success) continue;
                     string key = m.Groups[1].Value + " " + m.Groups[2].Value;
                     observations[key] = observations.GetValueOrDefault(key) + 1;
                 }
+            }
         var rows = routes.Select(r => {
             var path = r.Key.Split(' ')[1];
             string basename = Path.GetFileName(path);
